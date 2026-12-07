@@ -88,17 +88,19 @@ Kod GitHub'da (`gokalpyildiz/gulfem-hatun-konagi`). Site Vercel'de yayınlanır:
 
 ### 2. Alan adını bağlamak
 
-`gulfemhatunkonagi.com` Natro üzerinden alındı (29.10.2027'ye kadar geçerli). Natro'da **otomatik yenilemeyi açın**.
+Sitenin adresi **`www.gulfemhatunkonagi.com.tr`**. Alan adı Natro üzerinden 07.12.2026'da alındı, 06.12.2027'ye kadar geçerli. Natro'da **otomatik yenilemeyi açın**. (`gulfemhatunkonagi.com` başkasına ait; sitede kullanılmıyor.)
 
-1. Vercel → proje → **Settings → Domains** → `gulfemhatunkonagi.com` ekleyin. Vercel `www.gulfemhatunkonagi.com` adresini de eklemeyi ve ana adrese yönlendirmeyi önerir; kabul edin.
-2. Vercel ekranda hangi DNS kayıtlarını istediğini gösterir. Genellikle şunlardır, ama **ekranda yazanı kullanın**:
-   - `@` için **A** kaydı: `76.76.21.21`
-   - `www` için **CNAME** kaydı: `cname.vercel-dns.com`
-3. Natro paneli → Alan Adlarım → gulfemhatunkonagi.com:
-   - **Park sayfası / web yönlendirme** özelliğini kapatın.
-   - **DNS Yönetimi**'nde `@` için var olan A kaydını (`85.159.66.93`) silin, Vercel'in A kaydını ekleyin.
-   - `www` için var olan yönlendirmeyi (`redirect.natrocdn.com`) silin, Vercel'in CNAME kaydını ekleyin.
-   - **MX kayıtlarına (mx-01 / mx-02.kurumsaleposta.com) dokunmayın.** Bunlar kurumsal e-postanız içindir.
+Sitedeki canonical adresler, `sitemap.xml`, `robots.txt`, paylaşım (Open Graph) ve yapısal veri adresleri `https://www.gulfemhatunkonagi.com.tr/` olarak yazıldı. Ana adres değişirse bu dosyalarda da değiştirin.
+
+1. Vercel → proje → **Settings → Domains → Add Existing** → `gulfemhatunkonagi.com.tr` ekleyin. Vercel `www.gulfemhatunkonagi.com.tr` adresini ana adres yapar, `gulfemhatunkonagi.com.tr` adresini ona yönlendirir (308). Böyle kalsın.
+2. Vercel her satırın altında hangi DNS kayıtlarını istediğini gösterir (satırdaki *Invalid Configuration* yazısına tıklayın). **Ekranda yazanı kullanın**:
+   - `www` için **CNAME** kaydı: projeye özel bir değer (ör. `…vercel-dns-017.com`)
+   - `@` için **A** kaydı: Vercel'in gösterdiği IP
+3. Natro paneli → Alan Adlarım → gulfemhatunkonagi.com.tr:
+   - Nameserver'lar `ns1.natrohost.com` / `ns2.natrohost.com` olmalı (DNS Yönetimi ancak öyleyken çalışır).
+   - **Park sayfası / web yönlendirme** özelliği açıksa kapatın.
+   - **DNS Yönetimi**'nde `@` için var olan A kaydını silip Vercel'in A kaydını, `www` için Vercel'in CNAME kaydını ekleyin.
+   - İleride kurumsal e-posta alırsanız eklenecek **MX kayıtlarına** dokunmayın.
 4. DNS birkaç dakika ile 24 saat arasında yayılır. Vercel'deki alan adı satırı **Valid Configuration** olunca site yayında demektir. SSL (https) sertifikası otomatik ve ücretsizdir.
 
 Natro'dan hosting paketi almanıza gerek yok; hosting Vercel'de.
@@ -117,7 +119,6 @@ git add -A && git commit -m "Menü fiyatları güncellendi" && git push
 
 Vercel birkaç saniye içinde yeni hâli yayınlar. *Deployments* sekmesinden eski bir sürüme tek tıkla geri dönülebilir.
 
-İsteğe bağlı: `gulfemhatunkonagi.com.tr` şu an boşta. Markanızı korumak isterseniz alıp Vercel'de `.com`'a yönlendirebilirsiniz. Zorunlu değil.
 
 ## Arama motorlarında öne çıkmak: yapılacaklar listesi
 
