@@ -77,7 +77,7 @@
         { "@type": "Question", "name": "What are the opening hours of Gülfem Hatun Konağı?", "acceptedAnswer": { "@type": "Answer", "text": "We are open every day from 10:00 until midnight." } },
         { "@type": "Question", "name": "How can I book a table?", "acceptedAnswer": { "@type": "Answer", "text": "Send a WhatsApp message or call +90 542 289 29 25." } },
         { "@type": "Question", "name": "Where is Gülfem Hatun Konağı?", "acceptedAnswer": { "@type": "Answer", "text": "Gülfem Sk. No:14, 34672 Üsküdar, Istanbul, a few minutes' walk from Üsküdar Marmaray and metro station and the ferry pier." } },
-        { "@type": "Question", "name": "What is on the menu?", "acceptedAnswer": { "@type": "Answer", "text": "Pasta, Mediterranean-style pizza, traditional Turkish dishes, desserts, coffee and tea. The menu changes with the seasons." } }
+        { "@type": "Question", "name": "What is on the menu?", "acceptedAnswer": { "@type": "Answer", "text": "Hand-rolled Anatolian siron, kurzu and momo, handmade pasta and ravioli, pizza, breakfast, salads and desserts, plus Turkish coffee, espresso drinks, herbal teas and cold drinks. The full menu with prices is on our website." } }
       ]
     }
   ]
@@ -111,6 +111,7 @@
       <circle cx="20" cy="20" r="5.6" class="r-c"/>
       <circle cx="20" cy="20" r="2.2" class="r-d"/>
     </symbol>
+    <symbol id="i-dine" viewBox="0 0 24 24"><path d="M5 3v5a2.5 2.5 0 0 0 5 0V3M7.5 3v18M18 21V3c-2.4 1.6-3.5 4.4-3.5 7.5V13H18"/></symbol>
     <symbol id="i-pasta" viewBox="0 0 24 24"><path d="M3 12h18c0 4.4-4 8-9 8s-9-3.6-9-8Z"/><path d="M8 12c0-3 2.5-3 2.5-6M12 12c0-3 2.5-3 2.5-6M16 12c0-2.4 2-2.4 2-4.6"/></symbol>
     <symbol id="i-pizza" viewBox="0 0 24 24"><path d="M12 3 21 19c-6 3-12 3-18 0Z"/><path d="M4.8 16.2c4.6 2 9.8 2 14.4 0"/><circle cx="12" cy="10" r="1"/><circle cx="10" cy="14.5" r="1"/><circle cx="14.5" cy="14" r="1"/></symbol>
     <symbol id="i-pot" viewBox="0 0 24 24"><path d="M4 11h16v4c0 3-3.6 5-8 5s-8-2-8-5Z"/><path d="M2 11h20M9 7.5c0-2 1.2-2 1.2-4M14 7.5c0-2 1.2-2 1.2-4"/></symbol>
@@ -138,7 +139,7 @@
     </nav>
     <div class="top-act">
       <a class="lang" href="../" hreflang="tr" lang="tr" title="Türkçe">TR</a>
-      <a class="btn btn-red btn-sm" href="https://wa.me/905422892925?text=Hello%2C%20I%27d%20like%20to%20book%20a%20table.">Book a table</a>
+      <a class="btn btn-red btn-sm" data-rez href="https://wa.me/905422892925?text=Hello%2C%20I%27d%20like%20to%20book%20a%20table." target="_blank" rel="noopener">Book a table</a>
     </div>
   </div>
 </header>
@@ -146,43 +147,107 @@
 <main id="content">
 <section class="hero" aria-labelledby="title">
   <div class="hero-copy">
+    <p class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-dine"/></svg>Café &amp; Restaurant · Üsküdar</p>
     <h1 id="title">Gülfem Hatun Konağı</h1>
-    <p class="lead">A café and restaurant on Gülfem Street, in the heart of Üsküdar. Pasta, Mediterranean-style pizza, traditional Turkish dishes, desserts and coffee.</p>
-    <div class="cta">
-      <a class="btn btn-red" href="https://wa.me/905422892925?text=Hello%2C%20I%27d%20like%20to%20book%20a%20table."><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Book on WhatsApp</a>
-      <a class="btn btn-ghost" href="tel:+905422892925"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>+90 542 289 29 25</a>
-    </div>
   </div>
 
   <div class="scene-box">
     <svg class="scene" viewBox="0 0 1600 420" preserveAspectRatio="xMidYMax slice" role="img" aria-labelledby="scene-title">
-      <title id="scene-title">Üsküdar view: a red wooden konak in front, a mosque, the Bosphorus and the Maiden's Tower behind</title>
+      <title id="scene-title">Bosphorus view from Üsküdar: a cream wooden konak with a green awning, a woman chef tossing pizza and a waitress with a tray downstairs, diners upstairs, a cat at the door; a mosque beside it, Dolmabahçe Palace across the water, a ferry and the Maiden's Tower</title>
       <defs>
         <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--sea1)"/><stop offset="1" style="stop-color:var(--sea2)"/></linearGradient>
         <symbol id="win" viewBox="0 0 24 52"><rect width="24" height="52" class="s-trim"/><rect x="3" y="3" width="18" height="46" class="s-glass"/><path d="M12 3V49M3 22H21" class="s-mull"/><path d="M5 5H11L5 15Z" class="s-light"/></symbol>
         <g id="cy"><path d="M0 0C10 24 13 66 10 120H-10C-13 66-10 24 0 0Z" class="s-cy"/><path d="M0 0C10 24 13 66 10 120H0Z" class="s-cy2"/></g>
         <path id="gull" d="M0 0q7-7 14 0q7-7 14 0" class="s-gull"/>
+        <radialGradient id="halo"><stop offset="0" style="stop-color:var(--lamp);stop-opacity:.9"/><stop offset=".4" style="stop-color:var(--lamp);stop-opacity:.38"/><stop offset="1" style="stop-color:var(--lamp);stop-opacity:0"/></radialGradient>
+        <radialGradient id="starglow"><stop offset="0" stop-color="#fff6dc" stop-opacity=".85"/><stop offset="1" stop-color="#fff6dc" stop-opacity="0"/></radialGradient>
+        <linearGradient id="fire" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffd27a"/><stop offset=".5" stop-color="#f0903e"/><stop offset="1" stop-color="#8a3a1e"/></linearGradient>
+        <g id="spark"><circle r="9" fill="url(#starglow)"/><path d="M0-7.5L1.5-1.5L7.5 0L1.5 1.5L0 7.5L-1.5 1.5L-7.5 0L-1.5-1.5Z" class="s-star"/></g>
+        <path id="heart" d="M0 2.4C-3.6-.2-4.4-2.6-2.7-3.7C-1.6-4.4-.5-3.9 0-2.9C.5-3.9 1.6-4.4 2.7-3.7C4.4-2.6 3.6-.2 0 2.4Z"/>
+        <radialGradient id="moonglow"><stop offset=".3" style="stop-color:var(--orb);stop-opacity:.55"/><stop offset="1" style="stop-color:var(--orb);stop-opacity:0"/></radialGradient>
+        <linearGradient id="room" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--room1)"/><stop offset="1" style="stop-color:var(--room2)"/></linearGradient>
+        <path id="cloud" d="M-34 0a12 12 0 0 1 13-12a17 17 0 0 1 31-4a12 12 0 0 1 21 9a8 8 0 0 1 3 7z"/>
       </defs>
 
-      <!-- güneş / ay ve martılar -->
-      <circle cx="300" cy="150" r="58" class="s-orb" opacity=".22"/>
-      <circle cx="300" cy="150" r="32" class="s-orb"/>
-      <use href="#gull" x="1150" y="70"/><use href="#gull" x="1196" y="46"/><use href="#gull" x="392" y="92"/>
+      <!-- ay, bulutlar ve martılar -->
+      <g aria-hidden="true">
+        <circle cx="300" cy="150" r="100" fill="url(#moonglow)" class="moon-glow"/>
+        <circle cx="300" cy="150" r="58" class="s-orb moon-ring"/>
+        <circle cx="300" cy="150" r="32" class="s-orb"/>
+        <g class="s-crater"><circle cx="289" cy="140" r="6.5"/><circle cx="310" cy="158" r="4.6"/><circle cx="295" cy="163" r="2.8"/><circle cx="313" cy="139" r="2.4"/><circle cx="282" cy="155" r="2.2"/><circle cx="303" cy="146" r="1.6"/></g>
+        <g transform="translate(352 112) scale(.8)"><use href="#spark" class="sparkle d2"/></g>
+        <g transform="translate(250 196) scale(.6)"><use href="#spark" class="sparkle d5"/></g>
+      </g>
+      <g class="s-cloud" aria-hidden="true">
+        <g transform="translate(0 138)"><use href="#cloud" class="cloud c1"/></g>
+        <g transform="translate(0 64) scale(1.4)"><use href="#cloud" class="cloud c2"/></g>
+        <g transform="translate(0 196) scale(.8)"><use href="#cloud" class="cloud c3"/></g>
+      </g>
+      <g transform="translate(1150 70)"><g class="glide"><use href="#gull" class="gull"/></g></g>
+      <g transform="translate(1196 46)"><g class="glide gl2"><use href="#gull" class="gull fl2"/></g></g>
+      <g transform="translate(392 92)"><g class="glide gl3"><use href="#gull" class="gull fl3"/></g></g>
+      <g class="stars" aria-hidden="true">
+        <g transform="translate(612 58) scale(1.2)"><use href="#spark" class="sparkle d1"/></g>
+        <g transform="translate(700 30) scale(0.8)"><use href="#spark" class="sparkle d3"/></g>
+        <g transform="translate(786 44) scale(1)"><use href="#spark" class="sparkle d5"/></g>
+        <g transform="translate(852 20) scale(0.7)"><use href="#spark" class="sparkle d2"/></g>
+        <g transform="translate(996 30) scale(0.9)"><use href="#spark" class="sparkle d4"/></g>
+        <g transform="translate(1050 88) scale(1.3)"><use href="#spark" class="sparkle d6"/></g>
+        <g transform="translate(1098 150) scale(0.9)"><use href="#spark" class="sparkle d1"/></g>
+        <g transform="translate(1082 34) scale(0.7)"><use href="#spark" class="sparkle d3"/></g>
+        <g transform="translate(600 170) scale(0.9)"><use href="#spark" class="sparkle d4"/></g>
+        <g transform="translate(630 110) scale(0.8)"><use href="#spark" class="sparkle d6"/></g>
+        <g transform="translate(1032 150) scale(0.75)"><use href="#spark" class="sparkle d2"/></g>
+        <g transform="translate(560 72) scale(0.7)"><use href="#spark" class="sparkle d5"/></g>
+        <g class="s-star"><circle cx="560" cy="34" r="1.6" class="twinkle d2"/><circle cx="744" cy="56" r="1.3" class="twinkle d4"/><circle cx="958" cy="18" r="1.5" class="twinkle d1"/><circle cx="676" cy="64" r="1.2" class="twinkle d6"/><circle cx="1122" cy="104" r="1.5" class="twinkle d3"/><circle cx="584" cy="124" r="1.3" class="twinkle d5"/><circle cx="1064" cy="184" r="1.2" class="twinkle d1"/><circle cx="1140" cy="24" r="1.3" class="twinkle d4"/><circle cx="538" cy="150" r="1.4" class="twinkle d6"/><circle cx="822" cy="50" r="1.1" class="twinkle d3"/></g>
+      </g>
 
-      <!-- karşı kıyı -->
-      <path class="s-far" d="M0 292V266C110 256 210 262 320 258C430 253 540 263 660 256C780 250 900 261 1020 254C1150 247 1280 259 1410 251C1490 247 1560 253 1600 250V292Z"/>
+      <!-- karşı kıyı: Dolmabahçe -->
+      <path class="s-far" d="M0 292V262C80 254 160 258 240 248C300 236 370 226 440 228C520 230 590 226 660 240C760 252 900 258 1020 254C1150 247 1280 259 1410 251C1490 247 1560 253 1600 250V292Z"/>
       <g class="s-far2">
         <rect x="70" y="252" width="26" height="14"/><rect x="104" y="248" width="18" height="18"/>
-        <rect x="250" y="246" width="40" height="14"/><path d="M254 248a16 13 0 0 1 32 0z"/><rect x="296" y="222" width="4" height="34"/>
+        <rect x="360" y="236" width="14" height="14"/><rect x="378" y="231" width="12" height="19"/><rect x="394" y="236" width="16" height="14"/><rect x="430" y="232" width="18" height="18"/>
+        <rect x="530" y="232" width="14" height="18"/><rect x="548" y="236" width="18" height="14"/><rect x="570" y="231" width="12" height="19"/><rect x="590" y="236" width="16" height="14"/><rect x="616" y="240" width="14" height="10"/>
         <rect x="860" y="244" width="30" height="16"/><rect x="900" y="240" width="20" height="20"/>
         <rect x="1000" y="214" width="12" height="40"/><path d="M997 216L1006 196L1015 216Z"/>
         <rect x="1180" y="238" width="40" height="16"/><path d="M1184 240a16 14 0 0 1 32 0z"/><rect x="1172" y="212" width="4" height="40"/><rect x="1224" y="212" width="4" height="40"/>
         <rect x="1380" y="240" width="30" height="12"/><rect x="1500" y="238" width="22" height="14"/>
+        <rect x="250" y="282" width="400" height="7"/>
+      </g>
+      <g class="s-citylight" aria-hidden="true"><circle cx="364" cy="240" r=".9" class="twinkle d1"/><circle cx="369" cy="245" r=".9" class="twinkle d2"/><circle cx="382" cy="236" r=".9" class="twinkle d3"/><circle cx="385" cy="242" r=".9" class="twinkle d4"/><circle cx="399" cy="240" r=".9" class="twinkle d5"/><circle cx="534" cy="237" r=".9" class="twinkle d6"/><circle cx="540" cy="243" r=".9" class="twinkle d1"/><circle cx="552" cy="240" r=".9" class="twinkle d2"/><circle cx="560" cy="245" r=".9" class="twinkle d3"/><circle cx="574" cy="236" r=".9" class="twinkle d4"/><circle cx="576" cy="243" r=".9" class="twinkle d5"/><circle cx="594" cy="240" r=".9" class="twinkle d6"/><circle cx="600" cy="245" r=".9" class="twinkle d1"/><circle cx="620" cy="244" r=".9" class="twinkle d2"/><circle cx="76" cy="257" r=".9" class="twinkle d3"/><circle cx="108" cy="253" r=".9" class="twinkle d4"/><circle cx="1186" cy="243" r=".9" class="twinkle d5"/><circle cx="1390" cy="246" r=".9" class="twinkle d6"/><circle cx="1505" cy="243" r=".9" class="twinkle d1"/><circle cx="1516" cy="246" r=".9" class="twinkle d2"/><circle cx="440" cy="236" r=".9" class="twinkle d3"/><circle cx="500" cy="214" r=".9" class="twinkle d4"/></g>
+      <g class="palace">
+        <rect class="s-palace" x="340" y="256" width="300" height="28"/>
+        <rect class="s-palace2" x="338" y="253.5" width="304" height="3"/>
+        <rect class="s-palace" x="350" y="249" width="22" height="35"/><path class="s-palace2" d="M349 249.5L361 242L373 249.5Z"/><rect class="s-palace" x="402" y="249" width="22" height="35"/><path class="s-palace2" d="M401 249.5L413 242L425 249.5Z"/><rect class="s-palace" x="558" y="249" width="22" height="35"/><path class="s-palace2" d="M557 249.5L569 242L581 249.5Z"/><rect class="s-palace" x="610" y="249" width="22" height="35"/><path class="s-palace2" d="M609 249.5L621 242L633 249.5Z"/>
+        <rect class="s-palace" x="454" y="238" width="72" height="46"/><rect class="s-palace2" x="452" y="238" width="76" height="3"/>
+        <path class="s-palace" d="M462 238A28 15 0 0 1 518 238Z"/><rect class="s-palace2" x="488.6" y="218" width="2.8" height="6"/>
+        <path class="s-palace2" d="M460 247h1.6v33h-1.6zM468 247h1.6v33h-1.6zM476 247h1.6v33h-1.6zM484 247h1.6v33h-1.6zM492 247h1.6v33h-1.6zM500 247h1.6v33h-1.6zM508 247h1.6v33h-1.6zM516 247h1.6v33h-1.6z"/>
+        <path class="s-palwin" d="M344 260h2.2v4h-2.2zM344 271h2.2v4h-2.2zM351 260h2.2v4h-2.2zM351 271h2.2v4h-2.2zM358 260h2.2v4h-2.2zM358 271h2.2v4h-2.2zM365 260h2.2v4h-2.2zM365 271h2.2v4h-2.2zM372 260h2.2v4h-2.2zM372 271h2.2v4h-2.2zM379 260h2.2v4h-2.2zM379 271h2.2v4h-2.2zM386 260h2.2v4h-2.2zM386 271h2.2v4h-2.2zM393 260h2.2v4h-2.2zM393 271h2.2v4h-2.2zM400 260h2.2v4h-2.2zM400 271h2.2v4h-2.2zM407 260h2.2v4h-2.2zM407 271h2.2v4h-2.2zM414 260h2.2v4h-2.2zM414 271h2.2v4h-2.2zM421 260h2.2v4h-2.2zM421 271h2.2v4h-2.2zM428 260h2.2v4h-2.2zM428 271h2.2v4h-2.2zM435 260h2.2v4h-2.2zM435 271h2.2v4h-2.2zM442 260h2.2v4h-2.2zM442 271h2.2v4h-2.2zM449 260h2.2v4h-2.2zM449 271h2.2v4h-2.2zM533 260h2.2v4h-2.2zM533 271h2.2v4h-2.2zM540 260h2.2v4h-2.2zM540 271h2.2v4h-2.2zM547 260h2.2v4h-2.2zM547 271h2.2v4h-2.2zM554 260h2.2v4h-2.2zM554 271h2.2v4h-2.2zM561 260h2.2v4h-2.2zM561 271h2.2v4h-2.2zM568 260h2.2v4h-2.2zM568 271h2.2v4h-2.2zM575 260h2.2v4h-2.2zM575 271h2.2v4h-2.2zM582 260h2.2v4h-2.2zM582 271h2.2v4h-2.2zM589 260h2.2v4h-2.2zM589 271h2.2v4h-2.2zM596 260h2.2v4h-2.2zM596 271h2.2v4h-2.2zM603 260h2.2v4h-2.2zM603 271h2.2v4h-2.2zM610 260h2.2v4h-2.2zM610 271h2.2v4h-2.2zM617 260h2.2v4h-2.2zM617 271h2.2v4h-2.2zM624 260h2.2v4h-2.2zM624 271h2.2v4h-2.2zM631 260h2.2v4h-2.2zM631 271h2.2v4h-2.2z"/>
+        <rect class="s-palace" x="313" y="262" width="18" height="22"/><rect class="s-palace" x="316" y="232" width="12" height="30"/><rect class="s-palace" x="318" y="221" width="8" height="11"/>
+        <path class="s-palace2" d="M317 221A5 5 0 0 1 327 221ZM321.2 212h1.6v4.5h-1.6zM312 261h20v2h-20zM315 231h14v2h-14z"/>
+        <circle class="s-palwin clock" cx="322" cy="244" r="3.2"/>
+        <rect class="s-palace" x="268" y="266" width="36" height="18"/><path class="s-palace" d="M270 267A16 14 0 0 1 302 267Z"/>
+        <path class="s-palace2" d="M262 284V216h3v68zM261 236h5v1.6h-5zM261.5 216L263.5 204L265.5 216ZM307 284V216h3v68zM306 236h5v1.6h-5zM306.5 216L308.5 204L310.5 216ZM285.2 249h1.6v4h-1.6z"/>
       </g>
 
       <!-- Boğaz -->
       <rect y="288" width="1600" height="132" class="s-sea"/>
       <g class="shimmer"><path class="s-shim" d="M60 318h44M250 304h30M330 344h56M80 372h40M430 322h36M520 300h28M1300 300h40M1460 312h30"/></g>
+      <g class="moon-path" aria-hidden="true">
+        <ellipse cx="300" cy="318" rx="24" ry="30" fill="url(#moonglow)" opacity=".45"/>
+        <path class="s-glint gl-a" d="M286 296h28M282 314h36M288 332h24"/>
+        <path class="s-glint gl-b" d="M290 305h20M292 323h16M295 341h10"/>
+      </g>
+      <g transform="translate(690 296)" aria-hidden="true"><g class="ferry"><g class="ferry-bob">
+        <g class="s-smoke"><circle cx="29" cy="-13" r="2.6" class="fpuff"/><circle cx="29" cy="-13" r="2.6" class="fpuff"/><circle cx="29" cy="-13" r="2.6" class="fpuff"/></g>
+        <path class="wake" d="M57 14.5h12M61 12h7M59 17.5h16"/>
+        <rect x="26" y="-12" width="6" height="9" class="s-funnel"/><rect x="26" y="-12" width="6" height="2.6" class="s-dark"/>
+        <rect x="12" y="-4.5" width="32" height="7.5" rx="1" class="s-ferry"/>
+        <rect x="3" y="2.6" width="51" height="8" class="s-ferry"/>
+        <path class="s-hull" d="M0 9.6H58L53.5 17H5Z"/>
+        <path class="s-fwin" d="M7 4.6h2.4v3h-2.4zM11 4.6h2.4v3h-2.4zM15 4.6h2.4v3h-2.4zM19 4.6h2.4v3h-2.4zM23 4.6h2.4v3h-2.4zM27 4.6h2.4v3h-2.4zM31 4.6h2.4v3h-2.4zM35 4.6h2.4v3h-2.4zM39 4.6h2.4v3h-2.4zM43 4.6h2.4v3h-2.4zM47 4.6h2.4v3h-2.4zM51 4.6h2.4v3h-2.4zM15 -2.2h2.2v2.2h-2.2zM19 -2.2h2.2v2.2h-2.2zM23 -2.2h2.2v2.2h-2.2zM27 -2.2h2.2v2.2h-2.2zM31 -2.2h2.2v2.2h-2.2zM35 -2.2h2.2v2.2h-2.2zM39 -2.2h2.2v2.2h-2.2z"/>
+        <path class="s-mast" d="M9 3V-7"/><rect x="9" y="-7" width="4.6" height="2.8" fill="#d0342c"/>
+      </g></g></g>
 
       <!-- Kız Kulesi -->
       <ellipse cx="190" cy="354" rx="80" ry="8" class="s-shade"/>
@@ -197,25 +262,7 @@
       <rect x="190" y="212" width="2" height="16" class="s-dark"/>
       <rect x="184" y="278" width="7" height="12" rx="3" class="s-dark"/>
       <rect x="158" y="328" width="8" height="10" class="s-dark"/><rect x="176" y="328" width="8" height="10" class="s-dark"/>
-
-      <!-- cami -->
-      <rect x="428" y="150" width="14" height="250" class="s-stone"/>
-      <rect x="435" y="150" width="7" height="250" class="s-shade"/>
-      <rect x="422" y="214" width="26" height="6" class="s-stone2"/>
-      <rect x="424" y="262" width="22" height="5" class="s-stone2"/>
-      <path d="M426 152L435 106L444 152Z" class="s-lead"/>
-      <path d="M435 106L444 152H435Z" class="s-lead2"/>
-      <rect x="434" y="94" width="2" height="12" class="s-lead2"/>
-      <rect x="454" y="288" width="168" height="112" class="s-stone"/>
-      <rect x="574" y="288" width="48" height="112" class="s-shade"/>
-      <path d="M456 290A30 22 0 0 1 516 290Z" class="s-lead"/>
-      <path d="M560 290A30 22 0 0 1 620 290Z" class="s-lead"/>
-      <rect x="494" y="262" width="80" height="28" class="s-stone"/>
-      <rect x="552" y="262" width="22" height="28" class="s-shade"/>
-      <path d="M490 264A44 42 0 0 1 578 264Z" class="s-lead"/>
-      <path d="M534 222A44 42 0 0 1 578 264H534Z" class="s-lead2"/>
-      <rect x="533" y="204" width="2" height="18" class="s-lead2"/>
-      <path class="s-dark" d="M470 334v-14a6 6 0 0 1 12 0v14zM494 334v-14a6 6 0 0 1 12 0v14zM518 334v-14a6 6 0 0 1 12 0v14zM542 334v-14a6 6 0 0 1 12 0v14zM506 284v-8a4 4 0 0 1 8 0v8zM526 284v-8a4 4 0 0 1 8 0v8z"/>
+      <circle cx="191" cy="212" r="8" fill="url(#halo)" class="beacon-glow"/><circle cx="191" cy="211.5" r="1.8" class="beacon"/>
 
       <!-- arka servi ağaçları -->
       <use href="#cy" transform="translate(640 190) scale(1.3)"/>
@@ -224,66 +271,240 @@
       <!-- yakın kıyı ve sokak -->
       <path class="s-street" d="M0 420V398C170 396 320 392 382 386C414 366 436 350 470 346L1600 338V420Z"/>
       <rect y="400" width="1600" height="20" class="s-stone2"/>
+      <g class="promenade">
+        <path class="s-rail" d="M474 338H638M474 341.5H638M476 346V337.5M489 346V337.5M502 346V337.5M515 346V337.5M528 346V337.5M541 346V337.5M554 346V337.5M567 346V337.5M580 346V337.5M593 346V337.5M606 346V337.5M619 346V337.5M632 346V337.5"/>
+        <g class="lamp"><circle cx="520" cy="302" r="24" fill="url(#halo)" class="halo"/><rect x="519" y="304" width="2" height="42" class="s-post"/><rect x="516.5" y="297" width="7" height="9" rx="1.5" class="s-lamp"/><path class="s-post" d="M515.5 297.5h9l-2-3h-5zM519.2 294.5v-3h1.6v3z"/></g>
+        <g class="lamp l2"><circle cx="604" cy="302" r="24" fill="url(#halo)" class="halo"/><rect x="603" y="304" width="2" height="42" class="s-post"/><rect x="600.5" y="297" width="7" height="9" rx="1.5" class="s-lamp"/><path class="s-post" d="M599.5 297.5h9l-2-3h-5zM603.2 294.5v-3h1.6v3z"/></g>
+      </g>
 
-      <!-- tepedeki beyaz ev -->
-      <rect x="1290" y="262" width="180" height="80" class="s-h3"/>
-      <rect x="1444" y="262" width="26" height="80" class="s-shade"/>
-      <path d="M1282 264H1478L1444 236H1316Z" class="s-roof"/>
-      <use href="#win" x="1304" y="276" width="16" height="34"/><use href="#win" x="1332" y="276" width="16" height="34"/>
-      <use href="#win" x="1388" y="276" width="16" height="34"/><use href="#win" x="1416" y="276" width="16" height="34"/>
+      <!-- cami: Üsküdar İskele (Mihrimah Sultan) Camii'nden esinle -->
+      <g class="mosque">
+        <path class="s-lead" d="M1343 252A42 36 0 0 1 1427 252Z"/><path class="s-lead2" d="M1385 216A42 36 0 0 1 1427 252H1385Z"/>
+        <rect class="s-lead2" x="1384.2" y="200" width="1.6" height="16"/><circle class="s-lead2" cx="1385" cy="199" r="1.8"/>
+        <path class="s-lead" d="M1311 270A26 18 0 0 1 1363 270ZM1407 270A26 18 0 0 1 1459 270Z"/>
+        <rect class="s-stone" x="1347" y="250" width="76" height="14"/><rect class="s-shade" x="1385" y="250" width="38" height="14"/>
+        <path class="s-mwin" d="M1353 260v-4a1.5 1.5 0 0 1 3 0v4zM1361 260v-4a1.5 1.5 0 0 1 3 0v4zM1369 260v-4a1.5 1.5 0 0 1 3 0v4zM1377 260v-4a1.5 1.5 0 0 1 3 0v4zM1385 260v-4a1.5 1.5 0 0 1 3 0v4zM1393 260v-4a1.5 1.5 0 0 1 3 0v4zM1401 260v-4a1.5 1.5 0 0 1 3 0v4zM1409 260v-4a1.5 1.5 0 0 1 3 0v4zM1417 260v-4a1.5 1.5 0 0 1 3 0v4z"/>
+        <rect class="s-stone" x="1322" y="246" width="8" height="20"/><path class="s-lead" d="M1321 247A5 5 0 0 1 1331 247Z"/>
+        <rect class="s-stone" x="1440" y="246" width="8" height="20"/><path class="s-lead" d="M1439 247A5 5 0 0 1 1449 247Z"/>
+        <rect class="s-stone" x="1306" y="268" width="158" height="40"/><rect class="s-shade" x="1424" y="268" width="40" height="40"/>
+        <path class="s-mwin" d="M1314 284v-6a2 2 0 0 1 4 0v6zM1314 299v-6a2 2 0 0 1 4 0v6zM1326 284v-6a2 2 0 0 1 4 0v6zM1326 299v-6a2 2 0 0 1 4 0v6zM1338 284v-6a2 2 0 0 1 4 0v6zM1338 299v-6a2 2 0 0 1 4 0v6zM1350 284v-6a2 2 0 0 1 4 0v6zM1350 299v-6a2 2 0 0 1 4 0v6zM1362 284v-6a2 2 0 0 1 4 0v6zM1362 299v-6a2 2 0 0 1 4 0v6zM1374 284v-6a2 2 0 0 1 4 0v6zM1374 299v-6a2 2 0 0 1 4 0v6zM1386 284v-6a2 2 0 0 1 4 0v6zM1386 299v-6a2 2 0 0 1 4 0v6zM1398 284v-6a2 2 0 0 1 4 0v6zM1398 299v-6a2 2 0 0 1 4 0v6zM1410 284v-6a2 2 0 0 1 4 0v6zM1410 299v-6a2 2 0 0 1 4 0v6zM1422 284v-6a2 2 0 0 1 4 0v6zM1422 299v-6a2 2 0 0 1 4 0v6zM1434 284v-6a2 2 0 0 1 4 0v6zM1434 299v-6a2 2 0 0 1 4 0v6zM1446 284v-6a2 2 0 0 1 4 0v6zM1446 299v-6a2 2 0 0 1 4 0v6z"/>
+        <path class="s-lead" d="M1314 309A11 8 0 0 1 1336 309ZM1344 309A11 8 0 0 1 1366 309ZM1374 309A11 8 0 0 1 1396 309ZM1404 309A11 8 0 0 1 1426 309ZM1434 309A11 8 0 0 1 1456 309Z"/>
+        <rect class="s-stone2" x="1300" y="307" width="170" height="3"/>
+        <path class="s-lead" d="M1300 310H1470L1483 321H1287Z"/><path class="s-lead2" d="M1430 310H1470L1483 321H1442Z"/>
+        <rect class="s-stone" x="1292" y="321" width="186" height="21"/><rect class="s-shade" x="1444" y="321" width="34" height="21"/>
+        <path class="s-dark" d="M1298 342v-12a4.5 4.5 0 0 1 9 0v12zM1312 342v-12a4.5 4.5 0 0 1 9 0v12zM1326 342v-12a4.5 4.5 0 0 1 9 0v12zM1340 342v-12a4.5 4.5 0 0 1 9 0v12zM1354 342v-12a4.5 4.5 0 0 1 9 0v12zM1368 342v-12a4.5 4.5 0 0 1 9 0v12zM1382 342v-12a4.5 4.5 0 0 1 9 0v12zM1396 342v-12a4.5 4.5 0 0 1 9 0v12zM1410 342v-12a4.5 4.5 0 0 1 9 0v12zM1424 342v-12a4.5 4.5 0 0 1 9 0v12zM1438 342v-12a4.5 4.5 0 0 1 9 0v12zM1452 342v-12a4.5 4.5 0 0 1 9 0v12zM1466 342v-12a4.5 4.5 0 0 1 9 0v12z"/>
+        <rect class="s-stone" x="1288" y="128" width="9" height="214"/><rect class="s-shade" x="1292.5" y="128" width="4.5" height="214"/><rect class="s-stone2" x="1285" y="176" width="15" height="4"/><rect class="s-stone2" x="1285.5" y="226" width="14" height="4"/><rect class="s-stone2" x="1287" y="124" width="11" height="4"/><path class="s-lead" d="M1287 125L1292.5 88L1298 125Z"/><path class="s-lead2" d="M1292.5 88L1298 125H1292.5Z"/><rect class="s-lead2" x="1291.8" y="78" width="1.4" height="10"/>
+        <rect class="s-stone" x="1473" y="128" width="9" height="214"/><rect class="s-shade" x="1477.5" y="128" width="4.5" height="214"/><rect class="s-stone2" x="1470" y="176" width="15" height="4"/><rect class="s-stone2" x="1470.5" y="226" width="14" height="4"/><rect class="s-stone2" x="1472" y="124" width="11" height="4"/><path class="s-lead" d="M1472 125L1477.5 88L1483 125Z"/><path class="s-lead2" d="M1477.5 88L1483 125H1477.5Z"/><rect class="s-lead2" x="1476.8" y="78" width="1.4" height="10"/>
+      </g>
       <use href="#cy" transform="translate(1506 210) scale(1.1)"/>
       <use href="#cy" transform="translate(1540 246) scale(.8)"/>
       <use href="#cy" transform="translate(1024 250) scale(1.25)"/>
 
-      <!-- konak -->
+      <!-- konak: Gülfem Sokağı'ndaki krem rengi ahşap bina, yeşil tente -->
       <ellipse cx="830" cy="402" rx="200" ry="7" class="s-shadow"/>
-      <rect x="902" y="46" width="18" height="34" class="s-stone"/><rect x="912" y="46" width="8" height="34" class="s-shade"/><rect x="898" y="42" width="26" height="6" class="s-stone2"/>
-      <path d="M650 132L1010 132L944 70L716 70Z" class="s-roof"/>
-      <path d="M900 70H944L1010 132H930Z" class="s-shade"/>
-      <path class="s-line" d="M676 112H984M696 92H964"/>
-      <path d="M650 132L716 70H724L660 132Z" class="s-light"/>
-      <rect x="650" y="130" width="360" height="10" class="s-roof2"/>
+      <rect x="902" y="70" width="18" height="34" class="s-stone"/><rect x="912" y="70" width="8" height="34" class="s-shade"/><rect x="898" y="66" width="26" height="6" class="s-stone2"/>
+      <path d="M660 140H1000L950 98H710Z" class="s-kroof"/>
+      <path d="M912 98H950L1000 140H950Z" class="s-shade"/>
+      <path class="s-line" d="M688 118H972"/>
+      <path d="M660 140L710 98H717L668 140Z" class="s-light"/>
+      <rect x="656" y="136" width="348" height="7" class="s-kroof2"/>
+      <g class="smoke" aria-hidden="true">
+        <circle cx="911" cy="61" r="6" class="puff"/><circle cx="911" cy="61" r="6" class="puff"/>
+        <circle cx="911" cy="61" r="6" class="puff"/><circle cx="911" cy="61" r="6" class="puff"/>
+      </g>
 
-      <rect x="680" y="140" width="300" height="162" class="s-konak"/>
-      <rect x="944" y="140" width="36" height="162" class="s-konak2"/>
-      <rect x="680" y="140" width="6" height="162" class="s-trim"/><rect x="974" y="140" width="6" height="162" class="s-trim"/>
-      <rect x="680" y="216" width="300" height="6" class="s-trim"/>
-      <use href="#win" x="696" y="154" width="22" height="50"/><use href="#win" x="724" y="154" width="22" height="50"/>
-      <use href="#win" x="918" y="154" width="22" height="50"/><use href="#win" x="946" y="154" width="22" height="50"/>
-      <use href="#win" x="696" y="232" width="22" height="50"/><use href="#win" x="724" y="232" width="22" height="50"/>
-      <use href="#win" x="918" y="232" width="22" height="50"/><use href="#win" x="946" y="232" width="22" height="50"/>
-      <rect x="692" y="283" width="58" height="7" class="s-roof"/>
-      <rect x="914" y="283" width="58" height="7" class="s-roof"/>
-      <g class="s-f1"><circle cx="699" cy="281" r="4"/><circle cx="721" cy="280" r="4"/><circle cx="743" cy="281" r="4"/><circle cx="921" cy="281" r="4"/><circle cx="943" cy="280" r="4"/><circle cx="965" cy="281" r="4"/></g>
-      <g class="s-f2"><circle cx="710" cy="281" r="3.5"/><circle cx="732" cy="281" r="3.5"/><circle cx="932" cy="281" r="3.5"/><circle cx="954" cy="281" r="3.5"/></g>
+      <rect x="688" y="300" width="284" height="100" class="s-konak"/>
+      <rect x="944" y="300" width="28" height="100" class="s-konak2"/>
+      <path class="s-clap" d="M688 315h284M688 320h284M688 325h284M688 330h284M688 335h284M688 340h284M688 345h284M688 350h284M688 355h284M688 360h284M688 365h284M688 370h284M688 375h284M688 380h284M688 385h284M688 390h284"/>
+      <rect x="688" y="305" width="284" height="8" class="s-shade"/>
+      <rect x="688" y="305" width="5" height="95" class="s-trim"/><rect x="967" y="305" width="5" height="95" class="s-trim"/>
+      <rect x="686" y="392" width="288" height="8" class="s-stone2"/>
 
-      <rect x="908" y="140" width="12" height="162" class="s-shade"/>
-      <rect x="752" y="128" width="156" height="174" class="s-konak"/>
-      <rect x="896" y="128" width="12" height="174" class="s-konak2"/>
-      <rect x="752" y="128" width="5" height="174" class="s-light"/>
-      <rect x="748" y="124" width="164" height="7" class="s-trim"/>
-      <rect x="748" y="214" width="164" height="7" class="s-trim"/>
-      <use href="#win" x="764" y="148" width="24" height="52"/><use href="#win" x="800" y="148" width="24" height="52"/>
-      <use href="#win" x="836" y="148" width="24" height="52"/><use href="#win" x="870" y="148" width="24" height="52"/>
-      <use href="#win" x="764" y="234" width="24" height="52"/><use href="#win" x="800" y="234" width="24" height="52"/>
-      <use href="#win" x="836" y="234" width="24" height="52"/><use href="#win" x="870" y="234" width="24" height="52"/>
+      <rect x="676" y="143" width="308" height="157" class="s-konak"/>
+      <rect x="958" y="143" width="26" height="157" class="s-konak2"/>
+      <path class="s-clap" d="M676 148h308M676 153h308M676 158h308M676 163h308M676 168h308M676 173h308M676 178h308M676 183h308M676 188h308M676 193h308M676 198h308M676 203h308M676 208h308M676 213h308M676 218h308M676 223h308M676 228h308M676 233h308M676 238h308M676 243h308M676 248h308M676 253h308M676 258h308M676 263h308M676 268h308M676 273h308M676 278h308M676 283h308M676 288h308M676 293h308"/>
+      <rect x="676" y="143" width="6" height="157" class="s-trim"/><rect x="978" y="143" width="6" height="157" class="s-trim"/>
+      <rect x="676" y="219" width="308" height="5" class="s-trim"/>
+      <rect x="672" y="298" width="316" height="7" class="s-trim"/>
+      <use href="#win" x="705" y="152" width="26" height="54"/><use href="#win" x="750" y="152" width="26" height="54"/><use href="#win" x="795" y="152" width="26" height="54"/><use href="#win" x="840" y="152" width="26" height="54"/><use href="#win" x="885" y="152" width="26" height="54"/><use href="#win" x="930" y="152" width="26" height="54"/>
+      <rect x="702" y="206" width="32" height="3" class="s-trim"/><rect x="747" y="206" width="32" height="3" class="s-trim"/><rect x="792" y="206" width="32" height="3" class="s-trim"/><rect x="837" y="206" width="32" height="3" class="s-trim"/><rect x="882" y="206" width="32" height="3" class="s-trim"/><rect x="927" y="206" width="32" height="3" class="s-trim"/>
+      <use href="#win" x="705" y="232" width="26" height="54"/><use href="#win" x="750" y="232" width="26" height="54"/><use href="#win" x="795" y="232" width="26" height="54"/><use href="#win" x="840" y="232" width="26" height="54"/>
+      <rect x="702" y="286" width="32" height="3" class="s-trim"/><rect x="747" y="286" width="32" height="3" class="s-trim"/><rect x="792" y="286" width="32" height="3" class="s-trim"/><rect x="837" y="286" width="32" height="3" class="s-trim"/>
 
-      <rect x="688" y="302" width="284" height="98" class="s-stone"/>
-      <rect x="932" y="302" width="40" height="98" class="s-stone2"/>
-      <rect x="688" y="302" width="284" height="8" class="s-shade"/>
-      <path class="s-line" d="M688 330H972M688 356H972M688 380H972"/>
-      <rect x="746" y="298" width="168" height="9" class="s-trim"/>
-      <path class="s-strut" d="M760 308L780 334M900 308L880 334M830 308V334"/>
-      <rect x="712" y="340" width="34" height="38" rx="2" class="s-dark"/><path class="s-bars" d="M723 340V378M735 340V378"/>
-      <rect x="892" y="340" width="34" height="38" rx="2" class="s-dark"/><path class="s-bars" d="M903 340V378M915 340V378"/>
-      <path d="M806 400V356A24 24 0 0 1 854 356V400Z" class="s-dark"/>
-      <rect x="829" y="334" width="2" height="66" class="s-light"/>
-      <rect x="796" y="396" width="68" height="5" class="s-stone2"/>
-      <circle cx="796" cy="352" r="16" class="s-glow"/><rect x="792" y="346" width="8" height="12" rx="2" class="s-lamp"/>
-      <circle cx="864" cy="352" r="16" class="s-glow"/><rect x="860" y="346" width="8" height="12" rx="2" class="s-lamp"/>
-      <g class="s-cat"><ellipse cx="884" cy="390" rx="11" ry="10"/><circle cx="876" cy="377" r="7"/><path d="M870 374L871 364L876 370ZM878 370L883 364L883 374Z"/></g>
-      <path class="s-tail" d="M893 396C904 397 907 387 901 381"/>
+      <!-- mutfak penceresi: şef pizza hamuru çeviriyor -->
+      <g transform="translate(71 0)"><g class="shopwin chef-btn">
+        <rect x="699" y="337" width="84" height="54" rx="2" class="s-trim"/>
+        <rect x="702" y="340" width="78" height="48" class="s-room"/>
+        <circle class="hint-ring" cx="722" cy="362" r="20"/>
+        <path class="s-oven" d="M744 380V368A17 15 0 0 1 778 368V380Z"/><path class="s-oven2" d="M761 353A17 15 0 0 1 778 368V380H761Z"/>
+        <path class="s-ovenline" d="M746 362H776M745 371H777"/>
+        <rect x="758" y="340" width="6" height="14" class="s-flue"/>
+        <ellipse cx="761" cy="379" rx="15" ry="7" fill="url(#halo)" class="fire"/>
+        <path d="M751.5 380V374A9.5 7.5 0 0 1 770.5 374V380Z" fill="#2a1610"/>
+        <path class="flame" d="M755 380c-1.6-2.6.6-4.4 1.6-7c1.6 2.6 3 4.6 1.4 7z"/>
+        <path class="flame fl-b" d="M759 380c-1.8-3 .8-5.4 2-8.6c1.8 3.2 3.4 5.6 1.6 8.6z"/>
+        <path class="flame fl-c" d="M764 380c-1.4-2.4.6-4 1.4-6.4c1.4 2.4 2.8 4.2 1.4 6.4z"/>
+        <path class="s-flame2 flame fl-b" d="M759.8 380c-.9-1.6.4-2.8 1-4.6c1 1.8 1.8 3 .9 4.6z"/>
+        <rect x="702" y="380" width="78" height="8" class="s-counter"/><rect x="702" y="380" width="78" height="1.6" class="s-counter-top"/>
+        <ellipse cx="738" cy="379.4" rx="5.6" ry="1.6" class="s-crust"/><ellipse cx="738" cy="379.2" rx="4.4" ry="1.1" class="s-sauce"/>
+        <path d="M735.6 379.2h.9M738.6 378.8h.9M737.4 379.8h.8" stroke="#fff4d0" stroke-width=".7" stroke-linecap="round"/>
+        <path class="pot-steam" d="M736 376c-1.6-2 1.6-3.4 0-5.6M740 376c-1.6-2 1.6-3.4 0-5.6"/>
+        <g class="chef">
+          <path class="s-chef" d="M712 380V373C712 367.5 716 365.5 722 365.5C728 365.5 732 367.5 732 373V380Z"/>
+          <path d="M719 365.5H725L722 369.2Z" fill="#c8372d"/>
+          <circle cx="722" cy="371.6" r=".6" fill="#c9c1b3"/><circle cx="722" cy="375.4" r=".6" fill="#c9c1b3"/>
+          <path class="s-hair" d="M716.6 361c-.6-4.6 1.4-7.4 5.4-7.4s6 2.8 5.4 7.4l-1.2 3.4h-8.4z"/><path class="s-hair chef-pony" d="M726.6 356.6q4.2.8 3.8 6.6q-1.8-2.4-3.8-3.4z"/>
+          <circle cx="722" cy="360" r="5" class="s-skin"/>
+          <path class="s-hair" d="M717.4 358.4c.8-2.4 2.6-3.4 4.6-3.4s3.8 1 4.6 3.4c-1.4-1-3-1.4-4.6-1.4s-3.2.4-4.6 1.4z"/>
+          <path class="s-chef" d="M717.6 356V352.4H726.4V356Z"/><circle class="s-chef" cx="719.2" cy="351.4" r="2.8"/><circle class="s-chef" cx="722" cy="349.8" r="3.3"/><circle class="s-chef" cx="724.8" cy="351.4" r="2.8"/>
+          <path d="M717.6 355.4H726.4" stroke="#ddd5c6" stroke-width=".8"/>
+          <path class="face-line" d="M719.3 359.4q.9-.9 1.8 0M722.9 359.4q.9-.9 1.8 0M720.7 363.8q1.3.9 2.6 0"/>
+          <path class="face-line" d="M719.3 359.4l-.7-.5M724.7 359.4l.7-.5"/><path d="M720.9 363.5q1.1 1.1 2.2 0z" fill="#c8455e"/>
+          <circle class="s-blush" cx="718.4" cy="361.4" r="1.1"/><circle class="s-blush" cx="725.6" cy="361.4" r="1.1"/>
+          <path class="s-arm-chef" d="M730 368Q734 372 735.6 377.6"/><circle cx="735.8" cy="377.8" r="1.3" class="s-skin"/>
+          <path class="s-arm-chef" d="M714 368Q710.5 366 709 364.6"><animate attributeName="d" dur="1.8s" repeatCount="indefinite" keyTimes="0;.15;.5;.85;1" calcMode="spline" keySplines=".4 0 .6 1;.2 .6 .4 1;.6 0 .8 .4;.4 0 .6 1" values="M714 368Q710.5 366 709 364.6;M714 368Q710.5 366 709 361;M714 368Q710.5 366 709 359;M714 368Q710.5 366 709 362.6;M714 368Q710.5 366 709 364.6"/></path>
+          <circle cx="709" cy="364.6" r="1.3" class="s-skin"><animate attributeName="cy" dur="1.8s" repeatCount="indefinite" keyTimes="0;.15;.5;.85;1" calcMode="spline" keySplines=".4 0 .6 1;.2 .6 .4 1;.6 0 .8 .4;.4 0 .6 1" values="364.6;361;359;362.6;364.6"/></circle>
+          <ellipse cx="709" cy="362" rx="6" ry="1.6" class="s-dough"><animateTransform attributeName="transform" type="translate" dur="1.8s" repeatCount="indefinite" keyTimes="0;.15;.5;.85;1" calcMode="spline" keySplines=".4 0 .6 1;.2 .6 .4 1;.6 0 .8 .4;.4 0 .6 1" values="0 0;0 -3;0 -19;0 -2;0 0"/><animate attributeName="rx" values="6;2.2;6" dur=".5s" repeatCount="indefinite"/></ellipse>
+        </g>
+        <path d="M704 342H717L704 357Z" class="s-light"/>
+      </g></g>
+      <!-- zemin kat, sağ pencere: tepsiyle servis yapan garson -->
+      <g class="shopwin waiter-btn">
+        <rect x="877" y="337" width="84" height="54" rx="2" class="s-trim"/>
+        <rect x="880" y="340" width="78" height="48" class="s-room"/>
+        <rect x="928" y="346" width="26" height="1.6" fill="#8b5a3a"/>
+        <path d="M931 346v-3h3.4v3zM937 346v-4h3v4zM943 346v-3h3.4v3zM949 346v-4.4h2.6v4.4z" fill="#fff6e8"/><path d="M937 342h3M949 341.6h2.6" stroke="#2b7a4b" stroke-width=".9"/>
+        <circle class="hint-ring" cx="904" cy="362" r="20"/>
+        <g class="waitress-walk"><g class="waitress">
+          <path d="M897.8 361.4c-.6-4.8 1.6-7.8 6.2-7.8s6.8 3 6.2 7.8l-1 3.6h-10.4z" fill="#5a3524"/>
+          <path d="M894 380V373C894 367.5 898 365.5 904 365.5C910 365.5 914 367.5 914 373V380Z" fill="#2b2f36"/>
+          <path d="M901.6 365.5H906.4L904 368.4Z" fill="#fff"/>
+          <path d="M898.6 380L899.4 371.6H908.6L909.4 380Z" fill="#fffdf8"/><rect x="898.8" y="371" width="10.4" height="1.6" fill="#2b7a4b"/>
+          <circle cx="904" cy="359.6" r="5" class="s-skin"/>
+          <path d="M899 358.6c.7-3.2 2.8-4.6 5-4.6s4.3 1.4 5 4.6c-1.5-1.3-3.2-1.8-5-1.8s-3.5.5-5 1.8z" fill="#5a3524"/>
+          <circle cx="904" cy="352.6" r="2.6" fill="#5a3524"/><circle cx="906.6" cy="354.4" r=".9" fill="#e8789a"/>
+          <path class="face-line" d="M901.3 359.6q.9-.9 1.8 0M904.9 359.6q.9-.9 1.8 0M901.3 359.6l-.7-.5M906.7 359.6l.7-.5"/>
+          <path d="M902.8 362.4q1.2 1.2 2.4 0z" fill="#c8455e"/>
+          <circle class="s-blush" cx="900.4" cy="361.4" r="1"/><circle class="s-blush" cx="907.6" cy="361.4" r="1"/>
+          <path class="s-arm-w" d="M896 368Q893.4 371.4 894.4 375"/><circle cx="894.4" cy="375.2" r="1.3" class="s-skin"/>
+          <path class="s-arm-w" d="M912 368Q916.4 368 917.4 362.6"/><circle cx="917.4" cy="362.4" r="1.3" class="s-skin"/>
+          <ellipse cx="918" cy="361" rx="7" ry="1.3" fill="#c9ccd2"/>
+          <path class="s-tea" d="M913.6 360.6l.4-3.4q.4-1-.2-1.8h3.2q-.6.8-.2 1.8l.4 3.4z"/><path class="s-tea" d="M918.4 360.6l.4-3.4q.4-1-.2-1.8h3.2q-.6.8-.2 1.8l.4 3.4z"/>
+          <path class="pot-steam" d="M915.4 354c-1.2-1.6 1.2-2.6 0-4.4M920.2 354c-1.2-1.6 1.2-2.6 0-4.4"/>
+        </g></g>
+        <rect x="880" y="378" width="78" height="10" class="s-counter"/><rect x="880" y="378" width="78" height="1.6" class="s-counter-top"/>
+        <rect x="883.4" y="372.6" width="7.6" height="5.4" rx="1.6" fill="#c9ccd2"/><rect x="884.6" y="369" width="5.2" height="3.8" rx="1.2" fill="#e2e4e8"/><path d="M891 374.2q2.2-.4 2.6-2.4" stroke="#c9ccd2" stroke-width=".9" fill="none"/>
+        <path d="M940 378h12M946 378v-2.4" stroke="#c9c1b3" stroke-width="1"/><ellipse cx="946" cy="375.6" rx="6.4" ry="1.2" fill="#fffdf8"/>
+        <rect x="941.4" y="370" width="9.2" height="5.2" fill="#f2a0b4"/><rect x="941.4" y="369.2" width="9.2" height="1.8" fill="#fff6e8"/><rect x="941.4" y="372.4" width="9.2" height=".9" fill="#fff6e8"/><circle cx="946" cy="368.6" r="1.1" fill="#c8372d"/>
+        <path d="M882 342H895L882 357Z" class="s-light"/>
+      </g>
+      <!-- üst kat: afiyetle yiyen misafirler -->
+      <g transform="translate(0 -105)">
+      <g class="shopwin diners-btn">
+        <rect x="877" y="337" width="84" height="54" rx="2" class="s-trim"/>
+        <rect x="880" y="340" width="78" height="48" class="s-room"/>
+        <circle class="hint-ring" cx="919" cy="364" r="22"/>
+        <rect x="884.5" y="344.5" width="9" height="7" fill="#7fb3d0" stroke="#8b5a3a" stroke-width="1"/><path d="M885.5 350.5l2.6-3 2 2 1.6-1.4 1.8 2.4z" fill="#3c6f8c"/>
+        <rect x="944.5" y="344.5" width="9" height="7" fill="#e8b4a0" stroke="#8b5a3a" stroke-width="1"/><circle cx="949" cy="348" r="1.8" fill="#e8789a"/>
+        <g><animateTransform attributeName="transform" type="rotate" values="-5 919 340;5 919 340;-5 919 340" dur="3.4s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/>
+          <circle cx="919" cy="351" r="11" fill="url(#halo)" class="halo"/>
+          <path d="M919 340V346" stroke="#3b2a24" stroke-width=".7"/><path d="M914.4 350L916.6 346H921.4L923.6 350Z" fill="#c8372d"/><circle cx="919" cy="350.4" r="1.2" fill="#fff6d0"/>
+        </g>
+        <!-- misafir 1 -->
+        <path class="s-hair" d="M893 360c0-5 2.6-8 6-8s6 3 6 8v7h-12z"/>
+        <path class="s-shirt1" d="M891 380V371C891 367 894.5 365.5 899 365.5C903.5 365.5 907 367 907 371V380Z"/>
+        <g><animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 .5;0 0;0 .5;0 0;0 0" keyTimes="0;.47;.53;.59;.65;.71;1" dur="3.2s" repeatCount="indefinite"/>
+          <circle cx="899" cy="359" r="5" class="s-skin"/>
+          <path class="s-hair" d="M894 357.5c.6-3.4 2.8-4.8 5-4.8s4.4 1.4 5 4.8c-1.6-1.4-3.4-1.9-5-1.9s-3.4.5-5 1.9z"/><circle cx="903.6" cy="355" r="1.2" fill="#e8789a"/>
+          <path class="face-line" d="M896.3 358.9q.9-.9 1.8 0M899.9 358.9q.9-.9 1.8 0M897.8 361.8q1.2 1 2.4 0"/>
+          <circle class="s-blush" cx="895.6" cy="360.9" r="1"/><circle class="s-blush" cx="902.4" cy="360.9" r="1"/>
+        </g>
+        <!-- misafir 2 -->
+        <path class="s-shirt2" d="M931 380V371C931 367 934.5 365.5 939 365.5C943.5 365.5 947 367 947 371V380Z"/>
+        <g><animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 .5;0 0;0 .5;0 0;0 0" keyTimes="0;.47;.53;.59;.65;.71;1" dur="3.2s" begin="-1.6s" repeatCount="indefinite"/>
+          <circle cx="939" cy="359" r="5" class="s-skin2"/>
+          <path class="s-hair2" d="M934 357.6c0-3.6 2.2-5.4 5-5.4s5 1.8 5 5.4c-1.4-1.6-3.2-2.2-5-2.2s-3.6.6-5 2.2z"/>
+          <path class="face-line" d="M936.3 358.9q.9-.9 1.8 0M939.9 358.9q.9-.9 1.8 0M937.8 362.4q1.2 1 2.4 0"/>
+          <path d="M939 361.2c-.9-.7-2.2-.7-2.9.3c1-.1 1.9.2 2.9.3c1-.1 1.9-.4 2.9-.3c-.7-1-2-1-2.9-.3z" class="s-mustache"/>
+          <circle class="s-blush" cx="935.6" cy="360.9" r="1"/><circle class="s-blush" cx="942.4" cy="360.9" r="1"/>
+        </g>
+        <!-- masa -->
+        <rect x="886" y="374" width="66" height="3" class="s-cloth"/><rect x="888" y="377" width="62" height="7" class="s-cloth"/><rect x="888" y="381.6" width="62" height="1.4" fill="#c8372d"/>
+        <path class="s-tea" d="M892.4 374l.4-3.4q.4-1-.2-1.8h3.2q-.6.8-.2 1.8l.4 3.4z"/><path class="s-tea" d="M942.4 374l.4-3.4q.4-1-.2-1.8h3.2q-.6.8-.2 1.8l.4 3.4z"/>
+        <ellipse cx="919" cy="374.2" rx="9" ry="2" class="s-plate"/><ellipse cx="919" cy="373.8" rx="7.2" ry="1.6" class="s-crust"/><ellipse cx="919" cy="373.6" rx="5.8" ry="1.1" class="s-sauce"/>
+        <path d="M916 373.6h.9M919.6 373.2h.9M921.6 374h.8M918 374.2h.8" stroke="#fff4d0" stroke-width=".7" stroke-linecap="round"/>
+        <path class="pot-steam" d="M916 371c-1.6-2 1.6-3.4 0-5.6M921.5 371c-1.6-2 1.6-3.4 0-5.6"/>
+        <!-- kollar -->
+        <path class="s-arm1" d="M905 368Q908 372 910 374"><animate attributeName="d" values="M905 368Q908 372 910 374;M905 368Q908 372 910 374;M905 368Q908.5 366 902.4 364;M905 368Q908.5 366 902.4 364;M905 368Q908 372 910 374;M905 368Q908 372 910 374" dur="3.2s" begin="0s" repeatCount="indefinite" keyTimes="0;.3;.45;.62;.78;1" calcMode="spline" keySplines="0 0 1 1;.4 0 .6 1;0 0 1 1;.4 0 .6 1;0 0 1 1"/></path>
+        <g><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-7.6 -10;-7.6 -10;0 0;0 0" dur="3.2s" begin="0s" repeatCount="indefinite" keyTimes="0;.3;.45;.62;.78;1" calcMode="spline" keySplines="0 0 1 1;.4 0 .6 1;0 0 1 1;.4 0 .6 1;0 0 1 1"/>
+          <path d="M910 374l-1.4-2.6M908.2 371l.9-.5M908.6 371.8l.9-.5" stroke="#8f96a3" stroke-width=".6" stroke-linecap="round"/>
+          <circle cx="908.2" cy="371" r=".8" fill="#f2b84b"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.5;.52;.9;1" dur="3.2s" repeatCount="indefinite"/></circle>
+          <circle cx="910" cy="374" r="1.3" class="s-skin"/>
+        </g>
+        <path class="s-arm2" d="M933 368Q930 372 928 374"><animate attributeName="d" values="M933 368Q930 372 928 374;M933 368Q930 372 928 374;M933 368Q930 366 936.2 364.4;M933 368Q930 366 936.2 364.4;M933 368Q930 372 928 374;M933 368Q930 372 928 374" dur="3.2s" begin="-1.6s" repeatCount="indefinite" keyTimes="0;.3;.45;.62;.78;1" calcMode="spline" keySplines="0 0 1 1;.4 0 .6 1;0 0 1 1;.4 0 .6 1;0 0 1 1"/></path>
+        <g><animateTransform attributeName="transform" type="translate" values="0 0;0 0;8.2 -9.6;8.2 -9.6;0 0;0 0" dur="3.2s" begin="-1.6s" repeatCount="indefinite" keyTimes="0;.3;.45;.62;.78;1" calcMode="spline" keySplines="0 0 1 1;.4 0 .6 1;0 0 1 1;.4 0 .6 1;0 0 1 1"/>
+          <path d="M926.6 375.4L929 373.2L931.4 370.8Z" class="s-crust"/><circle cx="929.4" cy="373" r=".6" fill="#d2452f"/>
+          <circle cx="928" cy="374" r="1.3" class="s-skin2"/>
+        </g>
+        <g transform="translate(911 367)"><use href="#heart" class="cat-heart yum"/></g>
+        <g transform="translate(928 366)"><use href="#heart" class="cat-heart yum yum-b"/></g>
+        <path d="M882 342H895L882 357Z" class="s-light"/>
+      </g>
+      </g>
+      <rect x="874" y="286" width="90" height="3" class="s-trim"/>
+      <!-- yeşil tente (konağın adıyla) ve oval tabela -->
+      <g aria-hidden="true">
+        <path class="s-awn" d="M768 318H966L973 330H761Z"/><rect class="s-awn2" x="761" y="330" width="212" height="11"/>
+        <text x="867" y="338.6" class="s-awn-text" text-anchor="middle">Gülfem Hatun Konağı</text>
+        <ellipse cx="726" cy="316" rx="20" ry="8.4" class="s-sign"/><ellipse cx="726" cy="316" rx="18" ry="6.8" class="s-signline"/>
+        <text x="726" y="315.4" class="s-sign-text" text-anchor="middle">GÜLFEM HATUN</text><text x="726" y="319.8" class="s-sign-text sm" text-anchor="middle">KONAĞI</text>
+      </g>
+      <!-- açık kapı (gerçekteki gibi solda): içeride sıcak ışık ve yuvarlak ayna -->
+      <rect x="698" y="326" width="56" height="74" class="s-trim"/>
+      <rect x="704" y="331" width="44" height="12" class="s-glass"/><path class="s-mull" d="M726 331V343"/>
+      <rect x="704" y="346" width="44" height="54" fill="url(#room)"/>
+      <circle cx="732" cy="361" r="6.5" class="s-mirror"/>
+      <rect x="704" y="390" width="44" height="10" class="s-shade"/>
+      <path d="M704 346L713 350V396L704 400Z" class="s-trim"/><path d="M704 346L713 350V396L704 400Z" class="s-shade"/>
+      <rect x="694" y="396" width="64" height="5" class="s-stone2"/>
+      <g class="lamp l1" transform="translate(-34 0)"><circle cx="796" cy="352" r="30" fill="url(#halo)" class="halo"/><rect x="792" y="346" width="8" height="12" rx="2" class="s-lamp"/><rect x="794.5" y="349" width="3" height="6" rx="1.5" class="lamp-core"/><path class="s-dark" d="M791 346.5H801L799 343.5H793ZM795 343.5V340H797V343.5Z"/></g>
+      <g class="lamp l2"><circle cx="864" cy="352" r="30" fill="url(#halo)" class="halo"/><rect x="860" y="346" width="8" height="12" rx="2" class="s-lamp"/><rect x="862.5" y="349" width="3" height="6" rx="1.5" class="lamp-core"/><path class="s-dark" d="M859 346.5H869L867 343.5H861ZM863 343.5V340H865V343.5Z"/></g>
+      <g class="cat-btn" transform="translate(744 400) scale(1.3) translate(-884 -400)">
+        <circle class="hint-ring" cx="884" cy="383" r="24"/>
+        <g class="cat-play">
+          <path class="s-tail cat-tail" d="M893 396C904 397 907 387 901 381"/>
+          <g class="cat-body">
+            <ellipse class="s-cat" cx="884" cy="390" rx="11" ry="10"/>
+            <ellipse class="s-cat-belly" cx="881.5" cy="391.5" rx="5.5" ry="6.5"/>
+            <ellipse class="s-cat-belly" cx="878" cy="399" rx="3" ry="1.8"/><ellipse class="s-cat-belly" cx="885.5" cy="399" rx="3" ry="1.8"/>
+            <g class="cat-head">
+              <path class="s-cat" d="M869.5 373L870.5 362.5L876 368.5ZM878 368.5L883.5 362.5L884.5 373Z"/>
+              <path class="s-cat-pink" d="M871.2 370.4L871.6 365.4L874.4 368.4ZM879.6 368.4L882.4 365.4L882.8 370.4Z"/>
+              <circle class="s-cat" cx="877" cy="376" r="8"/>
+              <circle class="s-blush" cx="871.6" cy="379.2" r="1.8"/><circle class="s-blush" cx="882.4" cy="379.2" r="1.8"/>
+              <path class="cat-eye" d="M871.6 376Q873.4 373.8 875.2 376M878.8 376Q880.6 373.8 882.4 376"/>
+              <path class="s-cat-pink" d="M876 377.9H878L877 379Z"/>
+              <path class="cat-line" d="M877 379Q875.8 380.5 874.6 379.6M877 379Q878.2 380.5 879.4 379.6M870 378.4L865.6 377.4M870 380.2L865.6 381M884 378.4L888.4 377.4M884 380.2L888.4 381"/>
+            </g>
+          </g>
+          <path class="purr-wave" d="M891.5 373q2.2 3 0 6"/><path class="purr-wave" d="M894.5 371.5q3.4 4.5 0 9"/>
+          <g transform="translate(890 367)"><use href="#heart" class="cat-heart"/></g>
+        </g>
+      </g>
 
+      <!-- menü tahtası -->
+      <g class="board" aria-hidden="true" transform="translate(-313 0)">
+        <path class="s-woodline" d="M983 400L987.6 371M999 400L994.4 371"/>
+        <rect x="982.5" y="371.5" width="17" height="22" rx="1" class="s-board"/>
+        <path class="s-chalk" d="M986 377.6h7l-3.5 7zM995.2 378.6h2.6q-.5 1 0 2.2l-.3 3.2h-2l-.3-3.2q.5-1.2 0-2.2zM994.6 384.6h3.8M985.6 388.4h6M993.4 388.4h3.4M985.6 391h7"/>
+        <circle cx="988.4" cy="379.2" r=".55" fill="#fff"/><circle cx="990.4" cy="380.8" r=".55" fill="#fff"/>
+        <g transform="translate(996.4 390.6) scale(.42)"><use href="#heart" class="board-heart"/></g>
+      </g>
+      <!-- kaldırımda bistro masası -->
+      <g class="s-bistro" aria-hidden="true">
+        <path d="M988 381V399M982 399.5H994M972 400V368q0-3 3-3M972 385H982M982 385V400M1006 400V368q0-3-3-3M1006 385H996M996 385V400"/>
+        <ellipse cx="988" cy="380.6" rx="10" ry="2" class="s-bistro-top"/>
+      </g>
       <!-- komşu sarı ev -->
       <rect x="1052" y="330" width="188" height="70" class="s-stone"/>
       <rect x="1046" y="236" width="200" height="96" class="s-h2"/>
@@ -298,6 +519,23 @@
     </svg>
   </div>
 
+  <div class="hero-below">
+    <div class="hero-text">
+      <p class="lead">A café and restaurant on Gülfem Street, in the heart of Üsküdar. Hand-rolled siron and momo, handmade pasta, pizza, breakfast, desserts and coffee.</p>
+      <ul class="dish-chips" aria-label="Menu highlights">
+        <li><a href="#menu" data-tab="tab-pizza"><svg class="ic" aria-hidden="true"><use href="#i-pizza"/></svg>Pizza</a></li>
+        <li><a href="#menu" data-tab="tab-makarna"><svg class="ic" aria-hidden="true"><use href="#i-pasta"/></svg>Handmade pasta</a></li>
+        <li><a href="#menu" data-tab="tab-siron"><svg class="ic" aria-hidden="true"><use href="#i-pot"/></svg>Siron &amp; momo</a></li>
+        <li><a href="#menu" data-tab="tab-kahvalti"><svg class="ic" aria-hidden="true"><use href="#i-cup"/></svg>Breakfast</a></li>
+        <li><a href="#menu" data-tab="tab-tatli"><svg class="ic" aria-hidden="true"><use href="#i-cake"/></svg>Desserts &amp; coffee</a></li>
+      </ul>
+    </div>
+    <div class="cta">
+      <a class="btn btn-red" data-rez href="https://wa.me/905422892925?text=Hello%2C%20I%27d%20like%20to%20book%20a%20table." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Book on WhatsApp</a>
+      <a class="btn btn-ghost" href="tel:+905422892925"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>+90 542 289 29 25</a>
+    </div>
+  </div>
+
   <div class="plaque-cell">
     <aside class="plaque" aria-label="Quick facts">
       <svg class="tileband" aria-hidden="true" focusable="false"><rect width="100%" height="100%" fill="url(#tl)"/></svg>
@@ -308,7 +546,7 @@
           <div><dt>Address</dt><dd>Gülfem Sk. No:14, 34672 Üsküdar, Istanbul</dd></div>
           <div><dt>Phone</dt><dd><a href="tel:+905422892925">+90 542 289 29 25</a></dd></div>
         </dl>
-        <a class="plaque-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=41.0236418,29.0148443"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Get directions</a>
+        <a class="plaque-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=41.0236418,29.0148443" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Get directions</a>
       </div>
     </aside>
   </div>
@@ -321,7 +559,7 @@
       <h2 id="h-about">On Gülfem Street, in the heart of Üsküdar</h2>
       <p>Gülfem Hatun Konağı is tucked into Gülfem Street, among the historic lanes of Üsküdar. The street takes its name from Gülfem Hatun, who had a mosque built here in the 16th century; her mosque still stands on the corner.</p>
       <p>Our kitchen brings Italian- and Mediterranean-inspired pasta and pizza to the same table as traditional Turkish cooking. Drop in for coffee and dessert during the day, or stay for dinner.</p>
-      <a class="ig" href="https://www.instagram.com/gulfemhatunkonagi/"><svg class="ic" aria-hidden="true"><use href="#i-camera"/></svg>Today's plates on Instagram: @gulfemhatunkonagi</a>
+      <a class="ig" href="https://www.instagram.com/gulfemhatunkonagi/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-camera"/></svg>Today's plates on Instagram: @gulfemhatunkonagi</a>
     </div>
     <aside class="voices" aria-labelledby="h-voices">
       <svg class="tileband" aria-hidden="true" focusable="false"><rect width="100%" height="100%" fill="url(#tl)"/></svg>
@@ -333,7 +571,7 @@
           <li><svg aria-hidden="true"><use href="#rose"/></svg>A warm, bright room</li>
           <li><svg aria-hidden="true"><use href="#rose"/></svg>Good coffee and desserts</li>
         </ul>
-        <p class="src">Summarised from guest reviews on Tripadvisor and Apple Maps. <a href="https://www.tripadvisor.com/Restaurant_Review-g293974-d26326035">Read the reviews</a></p>
+        <p class="src">Summarised from guest reviews on Tripadvisor and Apple Maps. <a href="https://www.tripadvisor.com/Restaurant_Review-g293974-d26326035" target="_blank" rel="noopener">Read the reviews</a></p>
       </div>
     </aside>
   </div>
@@ -342,62 +580,208 @@
 <section id="menu" class="band menu" aria-labelledby="h-menu">
   <div class="wrap">
     <div class="sec-head">
-      <h2 id="h-menu">From our menu</h2>
-      <p>Coffee and dessert all day, hot dishes for lunch and dinner. The menu changes with the seasons.</p>
+      <h2 id="h-menu">Our menu</h2>
+      <p>From hand-rolled siron and momo to handmade pasta, pizza and desserts, with Turkish coffee, herbal teas and lemonades alongside.</p>
     </div>
-    <!-- EDIT: the dishes below are examples. Replace them with your real menu.
-         To add a price, put <span class="price">₺350</span> after the dish name. -->
-    <div class="menu-grid">
-      <article class="mcard">
-        <div class="mcard-h"><svg class="ic" aria-hidden="true"><use href="#i-pasta"/></svg><h3>Pasta</h3></div>
-        <ul>
-          <li><span class="dish">Penne arrabbiata</span><span class="desc">Tomato, garlic, chilli flakes</span></li>
-          <li><span class="dish">Fettuccine Alfredo</span><span class="desc">Cream, parmesan</span></li>
-          <li><span class="dish">Spaghetti bolognese</span><span class="desc">Beef ragù, tomato</span></li>
-        </ul>
-      </article>
-      <article class="mcard">
-        <div class="mcard-h"><svg class="ic" aria-hidden="true"><use href="#i-pizza"/></svg><h3>Mediterranean-style pizza</h3></div>
-        <ul>
-          <li><span class="dish">Margherita</span><span class="desc">Tomato, mozzarella, basil</span></li>
-          <li><span class="dish">Mediterranean</span><span class="desc">Olives, sun-dried tomatoes, rocket</span></li>
-          <li><span class="dish">Sucuk</span><span class="desc">Turkish beef sausage, kaşar cheese</span></li>
-        </ul>
-      </article>
-      <article class="mcard">
-        <div class="mcard-h"><svg class="ic" aria-hidden="true"><use href="#i-pot"/></svg><h3>Turkish kitchen</h3></div>
-        <ul>
-          <li><span class="dish">Mantı</span><span class="desc">Garlic yoghurt, butter sauce</span></li>
-          <li><span class="dish">Karnıyarık</span><span class="desc">Stuffed aubergine with rice</span></li>
-          <li><span class="dish">Grilled köfte</span><span class="desc">With bean salad</span></li>
-        </ul>
-      </article>
-      <article class="mcard">
-        <div class="mcard-h"><svg class="ic" aria-hidden="true"><use href="#i-cake"/></svg><h3>Desserts</h3></div>
-        <ul>
-          <li><span class="dish">Tiramisu</span><span class="desc">Mascarpone, espresso</span></li>
-          <li><span class="dish">Fırın sütlaç</span><span class="desc">Baked rice pudding, cinnamon</span></li>
-          <li><span class="dish">Chocolate soufflé</span><span class="desc">Served warm</span></li>
-        </ul>
-      </article>
-      <article class="mcard">
-        <div class="mcard-h"><svg class="ic" aria-hidden="true"><use href="#i-cup"/></svg><h3>Coffee</h3></div>
-        <ul>
-          <li><span class="dish">Turkish coffee</span><span class="desc">With Turkish delight</span></li>
-          <li><span class="dish">Latte</span><span class="desc">Hot or iced</span></li>
-          <li><span class="dish">Filter coffee</span><span class="desc">Brew of the day</span></li>
-        </ul>
-      </article>
-      <article class="mcard">
-        <div class="mcard-h"><svg class="ic" aria-hidden="true"><use href="#i-tea"/></svg><h3>Tea and drinks</h3></div>
-        <ul>
-          <li><span class="dish">Turkish tea</span><span class="desc">In a tulip glass</span></li>
-          <li><span class="dish">Homemade lemonade</span><span class="desc">With fresh mint</span></li>
-          <li><span class="dish">Fresh orange juice</span><span class="desc">Squeezed daily</span></li>
-        </ul>
-      </article>
+    <div class="mtabs" role="tablist" aria-label="Menu sections" hidden>
+      <button type="button" role="tab" id="tab-siron" aria-controls="m-siron" aria-selected="true">Siron, kurzu & momo</button>
+      <button type="button" role="tab" id="tab-makarna" aria-controls="m-makarna" aria-selected="false" tabindex="-1">Pasta</button>
+      <button type="button" role="tab" id="tab-pizza" aria-controls="m-pizza" aria-selected="false" tabindex="-1">Pizza</button>
+      <button type="button" role="tab" id="tab-kahvalti" aria-controls="m-kahvalti" aria-selected="false" tabindex="-1">Breakfast</button>
+      <button type="button" role="tab" id="tab-baslangic" aria-controls="m-baslangic" aria-selected="false" tabindex="-1">Starters</button>
+      <button type="button" role="tab" id="tab-salata" aria-controls="m-salata" aria-selected="false" tabindex="-1">Salads</button>
+      <button type="button" role="tab" id="tab-tatli" aria-controls="m-tatli" aria-selected="false" tabindex="-1">Desserts</button>
+      <button type="button" role="tab" id="tab-kahve" aria-controls="m-kahve" aria-selected="false" tabindex="-1">Coffee</button>
+      <button type="button" role="tab" id="tab-sicak" aria-controls="m-sicak" aria-selected="false" tabindex="-1">Hot drinks</button>
+      <button type="button" role="tab" id="tab-bitki" aria-controls="m-bitki" aria-selected="false" tabindex="-1">Herbal teas</button>
+      <button type="button" role="tab" id="tab-soguk-kahve" aria-controls="m-soguk-kahve" aria-selected="false" tabindex="-1">Iced coffee</button>
+      <button type="button" role="tab" id="tab-soguk" aria-controls="m-soguk" aria-selected="false" tabindex="-1">Cold drinks</button>
+      <button type="button" role="tab" id="tab-kokteyl" aria-controls="m-kokteyl" aria-selected="false" tabindex="-1">Cocktails</button>
     </div>
-    <p class="sample">Sample menu. For today's dishes and prices, message us on WhatsApp.</p>
+    <section class="mpanel" id="m-siron" aria-labelledby="h-m-siron">
+      <h3 class="mpanel-h" id="h-m-siron">Siron, kurzu & momo</h3>
+      <ul class="mcards">
+        <li><img src="../images/menu/af-a8d.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Vegetarian siron</h4><span class="price">₺490</span><p>Yufka pastry, caramelised onion, peppers, cheese, mushrooms, carrot, cream, yoghurt</p></div></li>
+        <li><img src="../images/menu/af-fa1.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Potato &amp; cheese siron</h4><span class="price">₺490</span><p>Yufka pastry, potato, carrot and onion mash, cheese, butter, cream, yoghurt</p></div></li>
+        <li><img src="../images/menu/af-ac0.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Siron with minced beef</h4><span class="price">₺590</span><p>Yufka pastry, minced beef, onion, butter, cream, yoghurt</p></div></li>
+        <li><img src="../images/menu/af-acb.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Momo</h4><span class="price">₺690</span><p>Hand-rolled dough, minced meat, onion, salt and black pepper</p></div></li>
+        <li><img src="../images/menu/af-772.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Kurzu</h4><span class="price">₺690</span><p>Hand-rolled dough, minced meat, onion, salt and black pepper</p></div></li>
+      </ul>
+    </section>
+    <section class="mpanel" id="m-makarna" aria-labelledby="h-m-makarna">
+      <h3 class="mpanel-h" id="h-m-makarna">Pasta</h3>
+      <ul class="mcards">
+        <li><img src="../images/menu/9c6TQzYcGod1HSJgYIYx-1673092811436.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Gülfem special pasta</h4><span class="price">₺550</span><p>Handmade creamy fettuccine on smoky roasted aubergine, with salad</p></div></li>
+        <li><img src="../images/menu/9c6TQzYcGod1HSJgYIYx-1670842519720.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Plain fettuccine</h4><span class="price">₺280</span><p>Fettuccine, cream, pesto, parmesan</p></div></li>
+        <li><img src="../images/menu/rEoiw2fJxJWk0SFRIvon-1691682493276.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Fettuccine with basil</h4><span class="price">₺310</span><p>Fettuccine, cream, parmesan and basil</p></div></li>
+        <li><img src="../images/menu/RtGTGBr66cwg0U8MNQYR-f96.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Curry fettuccine</h4><span class="price">₺310</span><p>Fettuccine, cream, pesto, curry, parmesan</p></div></li>
+        <li><img src="../images/menu/uoarpNODhXpGtqukeDls-1701084684418.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Fettuccine Alfredo</h4><span class="price">₺440</span><p>Fettuccine, cream, pesto, chicken, mushrooms, parmesan</p></div></li>
+        <li><img src="../images/menu/uoarpNODhXpGtqukeDls-1701084685162.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Fettuccine Alfredo with basil</h4><span class="price">₺460</span><p>Fettuccine, cream, chicken, mushrooms, parmesan and basil</p></div></li>
+        <li><img src="../images/menu/uoarpNODhXpGtqukeDls-1701084683572.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Fettuccine with wild mushrooms &amp; onion</h4><span class="price">₺420</span><p>Fettuccine, cream, walnuts, seasonal mushrooms, caramelised onion</p></div></li>
+        <li><img src="../images/menu/RtGTGBr66cwg0U8MNQYR-a88.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Curry fettuccine Alfredo</h4><span class="price">₺460</span><p>Fettuccine, chicken, mushrooms, cream, pesto, curry, parmesan</p></div></li>
+        <li><img src="../images/menu/uoarpNODhXpGtqukeDls-1701084679185.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Fettuccine bolognese</h4><span class="price">₺530</span><p>Fettuccine, bolognese sauce, parmesan</p></div></li>
+        <li><img src="../images/menu/ILKkypG07AyTnerjDCVz-1703172442382.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Fettuccine arrabbiata</h4><span class="price">₺340</span><p>Handmade fettuccine, arrabbiata sauce, sliced olives, parmesan</p></div></li>
+        <li><img src="../images/menu/uoarpNODhXpGtqukeDls-1701085149727.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Five-cheese ravioli</h4><span class="price">₺560</span><p>Italian-style ravioli filled with five cheeses, cream, pesto, parmesan</p></div></li>
+        <li><img src="../images/menu/uoarpNODhXpGtqukeDls-1701085150595.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Spinach ravioli</h4><span class="price">₺560</span><p>Spinach-filled ravioli, cream, pesto, parmesan</p></div></li>
+        <li><img src="../images/menu/uoarpNODhXpGtqukeDls-1701085151435.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Roasted aubergine ravioli</h4><span class="price">₺560</span><p>Ravioli filled with fire-roasted aubergine, Napoletana sauce, parmesan</p></div></li>
+        <li><img src="../images/menu/RtGTGBr66cwg0U8MNQYR-7b2.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Fettuccine napoletana</h4><span class="price">₺320</span><p>Fettuccine tossed in Napoletana tomato sauce, parmesan</p></div></li>
+      </ul>
+    </section>
+    <section class="mpanel" id="m-pizza" aria-labelledby="h-m-pizza">
+      <h3 class="mpanel-h" id="h-m-pizza">Pizza</h3>
+      <ul class="mcards">
+        <li><img src="../images/menu/rEoiw2fJxJWk0SFRIvon-1693935287244.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Margherita</h4><span class="price">₺480</span><p>Tomato sauce, mozzarella, cherry tomatoes</p></div></li>
+        <li><img src="../images/menu/rEoiw2fJxJWk0SFRIvon-1693935559921.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Funghi</h4><span class="price">₺580</span><p>Tomato sauce, mozzarella, seasonal mushrooms</p></div></li>
+        <li><img src="../images/menu/rEoiw2fJxJWk0SFRIvon-1693935527459.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Pepperoni</h4><span class="price">₺590</span><p>Tomato sauce, mozzarella, pepperoni, peppers</p></div></li>
+        <li><img src="../images/menu/rEoiw2fJxJWk0SFRIvon-1693935358622.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Mixed pizza</h4><span class="price">₺600</span><p>Tomato sauce, mozzarella, peppers, sucuk, olives, beef salami, mushrooms, sweetcorn</p></div></li>
+        <li><img src="../images/menu/rEoiw2fJxJWk0SFRIvon-1693935509156.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Chicken pizza</h4><span class="price">₺590</span><p>Tomato sauce, mozzarella, peppers, Cajun-spiced chicken breast</p></div></li>
+        <li><img src="../images/menu/rEoiw2fJxJWk0SFRIvon-1693935381727.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Affomiciato</h4><span class="price">₺720</span><p>Chef&#x27;s special white sauce, mozzarella, beef bacon, basil sauce, sesame</p></div></li>
+        <li><img src="../images/menu/rEoiw2fJxJWk0SFRIvon-1693935396082.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Anatolia</h4><span class="price">₺780</span><p>Tomato sauce, mozzarella, sucuk, peppers, pastırma, walnuts</p></div></li>
+        <li><img src="../images/menu/ILKkypG07AyTnerjDCVz-1708944059160.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Mediterranean pizza</h4><span class="price">₺550</span><p>Chef&#x27;s special sauce, mozzarella, parsley, rocket, dill, pesto, parmesan</p></div></li>
+        <li><img src="../images/menu/ILKkypG07AyTnerjDCVz-1701876973018.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Five-cheese pizza</h4><span class="price">₺650</span><p>Cream, Roquefort, cheddar, mozzarella, kaşar, parmesan, with honey on the side</p></div></li>
+        <li><img src="../images/menu/RtGTGBr66cwg0U8MNQYR-994.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Egelim</h4><span class="price">₺620</span><p>Pesto, cream, mozzarella, grilled courgette, cherry tomatoes, İzmir tulum cheese</p></div></li>
+      </ul>
+    </section>
+    <section class="mpanel" id="m-kahvalti" aria-labelledby="h-m-kahvalti">
+      <h3 class="mpanel-h" id="h-m-kahvalti">Breakfast</h3>
+      <ul class="mcards">
+        <li><img src="../images/menu/af-e4d.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Breakfast plate</h4><span class="price">₺540</span><p>A generous plate of traditional Turkish breakfast favourites, with two glasses of tea on the house.</p></div></li>
+        <li><img src="../images/menu/af-cc4.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Cheese toastie</h4><span class="price">₺200</span><p>Toasted sandwich with kaşar cheese</p></div></li>
+        <li><img src="../images/menu/af-792.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Cheese &amp; sucuk toastie</h4><span class="price">₺250</span><p>Toasted sandwich with kaşar cheese and Turkish sausage</p></div></li>
+      </ul>
+    </section>
+    <section class="mpanel" id="m-baslangic" aria-labelledby="h-m-baslangic">
+      <h3 class="mpanel-h" id="h-m-baslangic">Starters</h3>
+      <ul class="mcards">
+        <li><span class="mph" aria-hidden="true"><svg><use href="#rose"/></svg></span><div class="mi"><h4>Beyran wedding soup</h4><span class="price">₺290</span><p>Bone-marrow broth, lamb, cracked corn, rice, yoghurt, egg, black and red pepper</p></div></li>
+        <li><img src="../images/menu/uoarpNODhXpGtqukeDls-1701086294391.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Soup of the day</h4><span class="price">₺160</span></div></li>
+        <li><span class="mph" aria-hidden="true"><svg><use href="#rose"/></svg></span><div class="mi"><h4>Yoghurt</h4><span class="price">₺110</span></div></li>
+        <li><span class="mph" aria-hidden="true"><svg><use href="#rose"/></svg></span><div class="mi"><h4>Menemen</h4><span class="price">₺200</span><p>Turkish scrambled eggs with tomatoes and peppers</p></div></li>
+        <li><img src="../images/menu/af-696.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Fried potatoes</h4><span class="price">₺200</span></div></li>
+      </ul>
+    </section>
+    <section class="mpanel" id="m-salata" aria-labelledby="h-m-salata">
+      <h3 class="mpanel-h" id="h-m-salata">Salads</h3>
+      <ul class="mcards">
+        <li><img src="../images/menu/uoarpNODhXpGtqukeDls-1701086164339.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Grilled halloumi salad</h4><span class="price">₺370</span><p>Grilled halloumi, lettuce, sweetcorn, sliced olives, cucumber, cherry tomatoes, basil dressing</p></div></li>
+        <li><img src="../images/menu/RtGTGBr66cwg0U8MNQYR-1727354227254.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Barbecue chicken salad</h4><span class="price">₺390</span><p>Mixed greens, lettuce, tomato, cucumber, red pepper, green apple, honey-mustard dressing, barbecue chicken</p></div></li>
+        <li><img src="../images/menu/RtGTGBr66cwg0U8MNQYR-d2d.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Beetroot dream</h4><span class="price">₺380</span><p>Mixed greens, rocket, beetroot, cherry tomatoes, cucumber, walnuts, dried figs, goat cheese, oil and lemon dressing</p></div></li>
+      </ul>
+    </section>
+    <section class="mpanel" id="m-tatli" aria-labelledby="h-m-tatli">
+      <h3 class="mpanel-h" id="h-m-tatli">Desserts</h3>
+      <ul class="mcards">
+        <li><img src="../images/menu/ILKkypG07AyTnerjDCVz-1709901567475.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Ibiza</h4><span class="price">₺310</span><p>Red cake filled with chocolate cream and banana, with Belgian chocolate, blueberries and banana</p></div></li>
+        <li><img src="../images/menu/ILKkypG07AyTnerjDCVz-1704455732626.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Gülfem special</h4><span class="price">₺310</span><p>Red cake layered with pastry cream, topped with Belgian chocolate, blueberries and banana</p></div></li>
+        <li><img src="../images/menu/zkQDL55oqc1sw16dfD6b-1670773807725.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>San Sebastián cheesecake</h4><span class="price">₺310</span><p>A slice of classic San Sebastián cheesecake with Belgian chocolate</p></div></li>
+        <li><img src="../images/menu/rEoiw2fJxJWk0SFRIvon-1693657572565.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Paris-Brest</h4><span class="price">₺310</span><p>Choux pastry filled with pastry cream, with Belgian chocolate, banana and blueberries</p></div></li>
+        <li><img src="../images/menu/RtGTGBr66cwg0U8MNQYR-28f.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Pistachio San Sebastián</h4><span class="price">₺330</span><p>A slice of pistachio San Sebastián cheesecake with Belgian chocolate</p></div></li>
+        <li><img src="../images/menu/RtGTGBr66cwg0U8MNQYR-43c.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Orange San Sebastián</h4><span class="price">₺330</span><p>A slice of orange San Sebastián cheesecake with Belgian chocolate</p></div></li>
+      </ul>
+    </section>
+    <section class="mpanel" id="m-kahve" aria-labelledby="h-m-kahve">
+      <h3 class="mpanel-h" id="h-m-kahve">Coffee</h3>
+      <ul class="mrows">
+        <li><img src="../images/menu/WlZP031PK2zOGakCcyVL-1670774776300.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Turkish coffee</h4><span class="price">₺130</span></div></li>
+        <li><img src="../images/menu/uoarpNODhXpGtqukeDls-1701090472084.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Double Turkish coffee</h4><span class="price">₺190</span></div></li>
+        <li><img src="../images/menu/9c6TQzYcGod1HSJgYIYx-1673124864597.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Menengiç coffee</h4><span class="price">₺150</span><p>Caffeine-free, made from roasted terebinth</p></div></li>
+        <li><img src="../images/menu/zkQDL55oqc1sw16dfD6b-1670774461533.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Single espresso</h4><span class="price">₺130</span></div></li>
+        <li><img src="../images/menu/9c6TQzYcGod1HSJgYIYx-1673124763410.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Double espresso</h4><span class="price">₺190</span></div></li>
+        <li><img src="../images/menu/WlZP031PK2zOGakCcyVL-1670774625633.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Macchiato</h4><span class="price">₺220</span></div></li>
+        <li><img src="../images/menu/zkQDL55oqc1sw16dfD6b-1670774482199.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Americano</h4><span class="price">₺190</span></div></li>
+        <li><img src="../images/menu/uoarpNODhXpGtqukeDls-1701089303493.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Latte</h4><span class="price">₺210</span></div></li>
+        <li><img src="../images/menu/WlZP031PK2zOGakCcyVL-1670774567219.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Cappuccino</h4><span class="price">₺210</span></div></li>
+        <li><img src="../images/menu/WlZP031PK2zOGakCcyVL-1670774576521.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Flat white</h4><span class="price">₺230</span></div></li>
+        <li><img src="../images/menu/uoarpNODhXpGtqukeDls-1701089304385.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Cortado</h4><span class="price">₺220</span></div></li>
+        <li><img src="../images/menu/WlZP031PK2zOGakCcyVL-1670774704704.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Caramel latte</h4><span class="price">₺240</span></div></li>
+        <li><img src="../images/menu/WlZP031PK2zOGakCcyVL-1670775041900.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Mocha</h4><span class="price">₺240</span></div></li>
+        <li><img src="../images/menu/WlZP031PK2zOGakCcyVL-1670775048602.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>White mocha</h4><span class="price">₺240</span></div></li>
+        <li><img src="../images/menu/ILKkypG07AyTnerjDCVz-1703614556875.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Turkish coffee with mastic</h4><span class="price">₺150</span></div></li>
+        <li><img src="../images/menu/ILKkypG07AyTnerjDCVz-1703614580378.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Dibek coffee</h4><span class="price">₺150</span><p>Stone-ground Turkish coffee</p></div></li>
+        <li><img src="../images/menu/ILKkypG07AyTnerjDCVz-1709903495917.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Hazelnut latte</h4><span class="price">₺240</span></div></li>
+        <li><img src="../images/menu/ILKkypG07AyTnerjDCVz-1709903496748.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Strawberry latte</h4><span class="price">₺240</span></div></li>
+        <li><img src="../images/menu/ILKkypG07AyTnerjDCVz-1709903497435.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Vanilla latte</h4><span class="price">₺240</span></div></li>
+        <li><img src="../images/menu/ILKkypG07AyTnerjDCVz-1709903498142.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Coconut latte</h4><span class="price">₺240</span></div></li>
+        <li><img src="../images/menu/RtGTGBr66cwg0U8MNQYR-79a.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Filter coffee</h4><span class="price">₺190</span></div></li>
+      </ul>
+    </section>
+    <section class="mpanel" id="m-sicak" aria-labelledby="h-m-sicak">
+      <h3 class="mpanel-h" id="h-m-sicak">Hot drinks</h3>
+      <ul class="mrows">
+        <li><img src="../images/menu/WlZP031PK2zOGakCcyVL-1670774967431.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Tea</h4><span class="price">₺60</span><p>Turkish tea</p></div></li>
+        <li><img src="../images/menu/WlZP031PK2zOGakCcyVL-1670774987038.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Tea, by the cup</h4><span class="price">₺90</span><p>Turkish tea in a cup</p></div></li>
+        <li><img src="../images/menu/WlZP031PK2zOGakCcyVL-1670775017403.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Salep</h4><span class="price">₺180</span><p>Hot, creamy orchid-root milk drink</p></div></li>
+        <li><img src="../images/menu/WlZP031PK2zOGakCcyVL-1670774997912.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Hot chocolate</h4><span class="price">₺180</span></div></li>
+        <li><img src="../images/menu/uoarpNODhXpGtqukeDls-1701090586189.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Vanilla hot chocolate</h4><span class="price">₺210</span></div></li>
+        <li><img src="../images/menu/uoarpNODhXpGtqukeDls-1701090587072.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Caramel hot chocolate</h4><span class="price">₺210</span></div></li>
+      </ul>
+    </section>
+    <section class="mpanel" id="m-bitki" aria-labelledby="h-m-bitki">
+      <h3 class="mpanel-h" id="h-m-bitki">Herbal teas</h3>
+      <ul class="mrows">
+        <li><img src="../images/menu/ILKkypG07AyTnerjDCVz-1701091891405.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Exotic Green</h4><span class="price">₺190</span><p>Green tea, rose petals, mango</p></div></li>
+        <li><img src="../images/menu/ILKkypG07AyTnerjDCVz-1701091892213.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Cape Town</h4><span class="price">₺190</span><p>Rooibos, lemon balm, orange blossom, orange peel, stevia, vanilla</p></div></li>
+        <li><img src="../images/menu/ILKkypG07AyTnerjDCVz-1701091893103.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Winter Harmony</h4><span class="price">₺190</span><p>Ginger, lemongrass, cinnamon, liquorice root, fennel, aniseed, black pepper, rose, lemon balm, camomile</p></div></li>
+        <li><img src="../images/menu/ILKkypG07AyTnerjDCVz-1701091894072.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Vintage Blend</h4><span class="price">₺190</span><p>Linden, orange blossom, cinnamon bark</p></div></li>
+        <li><img src="../images/menu/ILKkypG07AyTnerjDCVz-1701091895118.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>La Jollia</h4><span class="price">₺190</span><p>Blackberry leaf, hibiscus, apple, dandelion, liquorice root, orange, mango, strawberry</p></div></li>
+        <li><img src="../images/menu/ILKkypG07AyTnerjDCVz-1701091896055.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Caramel Chai</h4><span class="price">₺190</span><p>Black tea, ginger, aniseed, black pepper, clove, cinnamon, fennel, cardamom, caramel</p></div></li>
+        <li><img src="../images/menu/RtGTGBr66cwg0U8MNQYR-b5d.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Linden tea</h4><span class="price">₺190</span></div></li>
+        <li><img src="../images/menu/RtGTGBr66cwg0U8MNQYR-4ea.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Sage tea</h4><span class="price">₺190</span></div></li>
+        <li><img src="../images/menu/RtGTGBr66cwg0U8MNQYR-b39.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Camomile tea</h4><span class="price">₺190</span></div></li>
+        <li><img src="../images/menu/RtGTGBr66cwg0U8MNQYR-8b0.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Mint &amp; lemon tea</h4><span class="price">₺190</span></div></li>
+        <li><img src="../images/menu/RtGTGBr66cwg0U8MNQYR-d11.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Apple &amp; cinnamon tea</h4><span class="price">₺190</span></div></li>
+        <li><img src="../images/menu/RtGTGBr66cwg0U8MNQYR-553.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Rosehip tea</h4><span class="price">₺190</span></div></li>
+        <li><img src="../images/menu/RtGTGBr66cwg0U8MNQYR-119.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Hibiscus tea</h4><span class="price">₺190</span></div></li>
+        <li><img src="../images/menu/RtGTGBr66cwg0U8MNQYR-5f2.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Forest fruit tea</h4><span class="price">₺190</span></div></li>
+        <li><img src="../images/menu/uoarpNODhXpGtqukeDls-1701091889612.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Scarlet</h4><span class="price">₺190</span><p>Hibiscus, apple, orange peel, rose petals, elderberry, blackcurrant</p></div></li>
+        <li><img src="../images/menu/uoarpNODhXpGtqukeDls-1701091890510.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Midnight Blue</h4><span class="price">₺190</span><p>Black tea, bergamot, mint, cornflower</p></div></li>
+      </ul>
+    </section>
+    <section class="mpanel" id="m-soguk-kahve" aria-labelledby="h-m-soguk-kahve">
+      <h3 class="mpanel-h" id="h-m-soguk-kahve">Iced coffee</h3>
+      <ul class="mrows">
+        <li><span class="mph" aria-hidden="true"><svg><use href="#rose"/></svg></span><div class="mi"><h4>Iced latte</h4><span class="price">₺260</span></div></li>
+        <li><span class="mph" aria-hidden="true"><svg><use href="#rose"/></svg></span><div class="mi"><h4>Iced mocha</h4><span class="price">₺280</span></div></li>
+        <li><span class="mph" aria-hidden="true"><svg><use href="#rose"/></svg></span><div class="mi"><h4>Iced caramel latte</h4><span class="price">₺280</span></div></li>
+        <li><span class="mph" aria-hidden="true"><svg><use href="#rose"/></svg></span><div class="mi"><h4>Iced americano</h4><span class="price">₺240</span></div></li>
+        <li><span class="mph" aria-hidden="true"><svg><use href="#rose"/></svg></span><div class="mi"><h4>Iced vanilla mocha</h4><span class="price">₺280</span></div></li>
+        <li><span class="mph" aria-hidden="true"><svg><use href="#rose"/></svg></span><div class="mi"><h4>Iced macchiato</h4><span class="price">₺280</span></div></li>
+        <li><span class="mph" aria-hidden="true"><svg><use href="#rose"/></svg></span><div class="mi"><h4>Iced hazelnut latte</h4><span class="price">₺280</span></div></li>
+        <li><span class="mph" aria-hidden="true"><svg><use href="#rose"/></svg></span><div class="mi"><h4>Iced white mocha</h4><span class="price">₺280</span></div></li>
+        <li><span class="mph" aria-hidden="true"><svg><use href="#rose"/></svg></span><div class="mi"><h4>Iced cappuccino</h4><span class="price">₺260</span></div></li>
+      </ul>
+    </section>
+    <section class="mpanel" id="m-soguk" aria-labelledby="h-m-soguk">
+      <h3 class="mpanel-h" id="h-m-soguk">Cold drinks</h3>
+      <ul class="mrows">
+        <li><img src="../images/menu/9c6TQzYcGod1HSJgYIYx-1672001435001.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Cola Turka</h4><span class="price">₺95</span></div></li>
+        <li><img src="../images/menu/af-6d2.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Mango lemonade</h4><span class="price">₺170</span></div></li>
+        <li><img src="../images/menu/RtGTGBr66cwg0U8MNQYR-c83.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Strawberry lemonade</h4><span class="price">₺160</span></div></li>
+        <li><img src="../images/menu/9c6TQzYcGod1HSJgYIYx-1672004653102.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Didi iced tea, peach</h4><span class="price">₺95</span></div></li>
+        <li><img src="../images/menu/ILKkypG07AyTnerjDCVz-1707232318300.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Didi iced tea, lemon</h4><span class="price">₺95</span></div></li>
+        <li><img src="../images/menu/ILKkypG07AyTnerjDCVz-1707232350453.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Didi iced tea, bergamot</h4><span class="price">₺95</span></div></li>
+        <li><img src="../images/menu/ILKkypG07AyTnerjDCVz-1704228737188.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Çamlıca orange soda</h4><span class="price">₺75</span></div></li>
+        <li><img src="../images/menu/rAr0NQbKZ5gKkQ7Yxqal-1670775818202.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Lemonade</h4><span class="price">₺150</span></div></li>
+        <li><img src="../images/menu/rAr0NQbKZ5gKkQ7Yxqal-1670775830252.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Churchill</h4><span class="price">₺110</span><p>Soda with lemon and salt</p></div></li>
+        <li><img src="../images/menu/rAr0NQbKZ5gKkQ7Yxqal-1670775785911.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Sparkling mineral water</h4><span class="price">₺60</span></div></li>
+        <li><img src="../images/menu/9c6TQzYcGod1HSJgYIYx-1672002029416.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Fruit-flavoured mineral water</h4><span class="price">₺75</span></div></li>
+        <li><img src="../images/menu/uoarpNODhXpGtqukeDls-1701091209763.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Çamlıca soda</h4><span class="price">₺75</span></div></li>
+        <li><img src="../images/menu/ILKkypG07AyTnerjDCVz-1702469167328.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Ayran</h4><span class="price">₺60</span><p>Salted yoghurt drink</p></div></li>
+        <li><img src="../images/menu/rAr0NQbKZ5gKkQ7Yxqal-1670775780411.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Water</h4><span class="price">₺40</span></div></li>
+        <li><img src="../images/menu/af-4ee.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Watermelon &amp; strawberry mineral water</h4><span class="price">₺75</span></div></li>
+      </ul>
+    </section>
+    <section class="mpanel" id="m-kokteyl" aria-labelledby="h-m-kokteyl">
+      <h3 class="mpanel-h" id="h-m-kokteyl">Cocktails</h3>
+      <ul class="mrows">
+        <li><span class="mph" aria-hidden="true"><svg><use href="#rose"/></svg></span><div class="mi"><h4>Amazon</h4><span class="price">₺390</span><p>Pineapple, mango, peach, lemon, green apple</p></div></li>
+        <li><img src="../images/menu/rEoiw2fJxJWk0SFRIvon-1693663817572.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Sunset</h4><span class="price">₺320</span><p>Pomegranate, strawberry, peach, pineapple</p></div></li>
+        <li><img src="../images/menu/rEoiw2fJxJWk0SFRIvon-1693663796481.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Tropical Runner</h4><span class="price">₺320</span><p>Basil, mint, lemon, green apple, Sprite</p></div></li>
+        <li><img src="../images/menu/rEoiw2fJxJWk0SFRIvon-1693663784147.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Mojito</h4><span class="price">₺320</span><p>Lime, mint, brown sugar, soda, Sprite (alcohol-free)</p></div></li>
+        <li><img src="../images/menu/rEoiw2fJxJWk0SFRIvon-1693663807574.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><div class="mi"><h4>Red Win</h4><span class="price">₺320</span><p>Forest fruits, blackberry, raspberry</p></div></li>
+      </ul>
+    </section>
+    <p class="sample">Prices are in Turkish lira and may change. You can also <a href="https://menu-online.co/glfmhtn/bah%C3%A7e-1/menu" target="_blank" rel="noopener">open our QR menu</a> (in Turkish).</p>
   </div>
 </section>
 
@@ -408,9 +792,9 @@
       <address>Gülfem Sk. No:14, 34672 Üsküdar, Istanbul</address>
       <p>A few minutes' walk from Üsküdar Marmaray and metro station and from the ferry pier.</p>
       <div class="dir">
-        <a class="btn btn-blue" href="https://www.google.com/maps/dir/?api=1&amp;destination=41.0236418,29.0148443"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Google Maps</a>
-        <a class="btn btn-line" href="https://maps.apple.com/place?place-id=I929AC56E45F857A3">Apple Maps</a>
-        <a class="btn btn-line" href="https://yandex.com/maps/?pt=29.0148443,41.0236418&amp;z=18&amp;l=map">Yandex Maps</a>
+        <a class="btn btn-blue" href="https://www.google.com/maps/dir/?api=1&amp;destination=41.0236418,29.0148443" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Google Maps</a>
+        <a class="btn btn-line" href="https://maps.apple.com/place?place-id=I929AC56E45F857A3" target="_blank" rel="noopener">Apple Maps</a>
+        <a class="btn btn-line" href="https://yandex.com/maps/?pt=29.0148443,41.0236418&amp;z=18&amp;l=map" target="_blank" rel="noopener">Yandex Maps</a>
       </div>
       <h3>Opening hours</h3>
       <ul class="hours">
@@ -443,7 +827,7 @@
       <p>Send us a WhatsApp message or give us a call. We welcome you on Gülfem Street every day from 10:00 to midnight.</p>
     </div>
     <div class="cta">
-      <a class="btn btn-white" href="https://wa.me/905422892925?text=Hello%2C%20I%27d%20like%20to%20book%20a%20table."><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Message on WhatsApp</a>
+      <a class="btn btn-white" data-rez href="https://wa.me/905422892925?text=Hello%2C%20I%27d%20like%20to%20book%20a%20table." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Message on WhatsApp</a>
       <a class="btn btn-outline-white" href="tel:+905422892925"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>+90 542 289 29 25</a>
     </div>
   </div>
@@ -456,7 +840,7 @@
       <div><dt>What are your opening hours?</dt><dd>We are open every day from 10:00 until midnight.</dd></div>
       <div><dt>How can I book a table?</dt><dd>Send a WhatsApp message or call +90 542 289 29 25.</dd></div>
       <div><dt>Where are you?</dt><dd>Gülfem Sk. No:14, Üsküdar, Istanbul, a few minutes' walk from Üsküdar Marmaray and metro station and the ferry pier.</dd></div>
-      <div><dt>What is on the menu?</dt><dd>Pasta, Mediterranean-style pizza, traditional Turkish dishes, desserts, coffee and tea. The menu changes with the seasons.</dd></div>
+      <div><dt>What is on the menu?</dt><dd>Hand-rolled Anatolian siron, kurzu and momo, handmade pasta and ravioli, pizza, breakfast, salads and desserts, plus Turkish coffee, espresso drinks, herbal teas and cold drinks. <a href="#menu">See the full menu with prices above.</a></dd></div>
     </dl>
   </div>
 </section>
@@ -482,9 +866,9 @@
       <div>
         <h3>Follow us</h3>
         <ul>
-          <li><a href="https://www.instagram.com/gulfemhatunkonagi/">Instagram</a></li>
-          <li><a href="https://www.tripadvisor.com/Restaurant_Review-g293974-d26326035">Tripadvisor</a></li>
-          <li><a href="https://maps.apple.com/place?place-id=I929AC56E45F857A3">Apple Maps</a></li>
+          <li><a href="https://www.instagram.com/gulfemhatunkonagi/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.tripadvisor.com/Restaurant_Review-g293974-d26326035" target="_blank" rel="noopener">Tripadvisor</a></li>
+          <li><a href="https://maps.apple.com/place?place-id=I929AC56E45F857A3" target="_blank" rel="noopener">Apple Maps</a></li>
           <li><a href="../" hreflang="tr" lang="tr">Türkçe</a></li>
         </ul>
       </div>
@@ -498,10 +882,12 @@
 
 <nav class="mbar" aria-label="Quick contact">
   <a href="tel:+905422892925"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
-  <a class="wa" href="https://wa.me/905422892925?text=Hello%2C%20I%27d%20like%20to%20book%20a%20table."><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>WhatsApp</a>
-  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=41.0236418,29.0148443"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Directions</a>
+  <a class="wa" data-rez href="https://wa.me/905422892925?text=Hello%2C%20I%27d%20like%20to%20book%20a%20table." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>WhatsApp</a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=41.0236418,29.0148443" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Directions</a>
 </nav>
 
 <script src="../assets/js/main.js" defer></script>
+<script src="../assets/js/play.js" defer></script>
+<script src="../assets/js/reserve.js" defer></script>
 </body>
 </html>

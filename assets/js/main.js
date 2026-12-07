@@ -52,5 +52,56 @@
     });
   }
 
+  // Menü sekmeleri (JavaScript yoksa tüm kategoriler alt alta görünür)
+  const tablist = document.querySelector('.mtabs');
+  if (tablist) {
+    const tabs = [...tablist.querySelectorAll('[role="tab"]')];
+    const panels = tabs.map(t => document.getElementById(t.getAttribute('aria-controls')));
+    const select = (i, user) => {
+      tabs.forEach((t, j) => {
+        const on = i === j;
+        t.setAttribute('aria-selected', String(on));
+        t.tabIndex = on ? 0 : -1;
+        panels[j].hidden = !on;
+      });
+      if (user) {
+        // sekme şeridini yalnızca yatayda kaydır; sayfa yerinden oynamasın
+        const t = tabs[i];
+        tablist.scrollTo({ left: t.offsetLeft - (tablist.clientWidth - t.offsetWidth) / 2, behavior: 'smooth' });
+        if (user === 'key') t.focus();
+      }
+    };
+    panels.forEach((p, i) => { p.setAttribute('role', 'tabpanel'); p.setAttribute('aria-labelledby', tabs[i].id); p.tabIndex = 0; });
+    tabs.forEach((t, i) => {
+      t.addEventListener('click', () => select(i, 'click'));
+      t.addEventListener('keydown', e => {
+        const k = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key];
+        if (k === undefined) return;
+        e.preventDefault();
+        select((k + tabs.length) % tabs.length, 'key');
+      });
+    });
+    // Giriş bölümündeki yemek etiketleri ilgili menü sekmesini açar
+    // (sonradan eklenen bağlantılar da çalışsın diye belge düzeyinde dinlenir, ör. oyun penceresi)
+    document.addEventListener('click', e => {
+      const a = e.target.closest('[data-tab]');
+      if (!a) return;
+      const i = tabs.findIndex(t => t.id === a.dataset.tab);
+      if (i >= 0) select(i, 'click');
+    });
+    tablist.hidden = false;
+    tablist.closest('.wrap').classList.add('tabs-on');
+    select(0, false);
+  }
+
+  // "Hareketi azalt" açıksa sahnedeki SMIL animasyonlarını (şef, misafirler) durdur
+  const still = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const syncMotion = () => document.querySelectorAll('svg.scene').forEach(svg => {
+    if (!svg.pauseAnimations) return;
+    if (still.matches) { svg.pauseAnimations(); svg.setCurrentTime(0); } else svg.unpauseAnimations();
+  });
+  syncMotion();
+  still.addEventListener('change', syncMotion);
+
   document.querySelectorAll('[data-year]').forEach(el => { el.textContent = String(now.getFullYear()); });
 }

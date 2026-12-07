@@ -1,7 +1,7 @@
 # Gülfem Hatun Konağı · Web Sitesi
 
 Üsküdar'daki Gülfem Hatun Konağı kafe ve restoranının resmi web sitesi.
-Saf HTML, CSS ve biraz JavaScript ile yazıldı. Kurulum veya derleme gerektirmez, ücretsiz olarak GitHub Pages'te yayınlanabilir.
+Saf HTML, CSS ve biraz JavaScript ile yazıldı. Kurulum veya derleme gerektirmez, Vercel'de yayınlanır (aşağıda "Yayınlamak" bölümüne bakın).
 
 - Türkçe sayfa: `index.html`
 - İngilizce sayfa: `en/index.html`
@@ -33,12 +33,21 @@ site.webmanifest      Telefonda "ana ekrana ekle" bilgileri
 
 ## Yayına almadan önce mutlaka düzenleyin
 
-1. **Menü** (`index.html` ve `en/index.html` içindeki `#menu` bölümü). Şu anki yemekler **örnektir**. Kendi ürünlerinizi yazın. Fiyat eklemek için yemek adından sonra `<span class="price">₺350</span>` ekleyin. Menünüz güncellendiğinde "Örnek menüdür…" yazan `<p class="sample">` satırını silin.
+1. **Menü** (`index.html` ve `en/index.html` içindeki `#menu` bölümü). Ürünler, açıklamalar, fiyatlar ve fotoğraflar masadaki QR menüden ([menu-online.co](https://menu-online.co/glfmhtn/bah%C3%A7e-1/menu)) Aralık 2026'da aktarıldı. Ürün fotoğrafları `images/menu/` klasöründe. Her kategori `<section class="mpanel">` içinde, her ürün bir `<li>` satırı: adı `<h4>`, fiyatı `<span class="price">₺490</span>`, açıklaması `<p>`. QR menüde fiyat değişince sitedeki fiyatları da güncellemeyi unutmayın (iki dilde).
    Menüyü resim veya PDF olarak değil, bu şekilde **yazı olarak** tutmak önemlidir, çünkü Google yalnızca yazıyı okuyabilir. "Üsküdar makarna" gibi aramalarda çıkmanızı bu sağlar.
 2. **Hakkımızda metni**: Sokağın adını Gülfem Hatun Camii'nden aldığını anlatan bir taslak yazdım. Kendi hikâyenizi ekleyin: konağın geçmişi, mutfağın sahibi, imza yemekleriniz…
-3. **WhatsApp**: Butonlar 0542 289 29 25 numarasına gidiyor. Bu numarada WhatsApp (tercihen WhatsApp Business) olduğundan emin olun.
+3. **WhatsApp ve rezervasyon**: Butonlar 0542 289 29 25 numarasına gidiyor. Bu numarada WhatsApp (tercihen WhatsApp Business) olduğundan emin olun. Rezervasyon butonları önce küçük bir pencere açar: kişi sayısı, açık/kapalı alan, tarih ve saat seçilir, ardından bu bilgiler hazır bir mesaj olarak WhatsApp'ta açılır (`assets/js/reserve.js`). Saat seçenekleri 10:00–23:00 arasıdır; saatler değişirse dosyanın başındaki `OPEN` / `LAST` değerlerini de güncelleyin. Açık alanınız yoksa ya da kapanırsa, aynı dosyadaki `areas` listesinden `out` seçeneğini kaldırın.
 4. **Saatler**: Her gün 10:00–24:00 olarak girildi (Apple Haritalar'daki bilgiye göre). Değişirse 3 yere bakın: sayfadaki yazılar, `openingHoursSpecification` (JSON-LD) ve `assets/js/main.js` içindeki `OPEN_HOUR` / `CLOSE_HOUR`.
 5. **Linkler**: Tripadvisor ve Instagram linklerine bir kez tıklayıp doğru sayfaya gittiklerini kontrol edin.
+
+## Sahnedeki oyunlar
+
+Ana sayfadaki konak çiziminde dört karaktere tıklanabilir. Kodu `assets/js/play.js` dosyasında, görünümü `assets/css/style.css` içinde.
+
+- **Kedi**: Mırlar (ses tarayıcıda üretilir, dosya yok) ve tüy oyunu açılır.
+- **Şef**: Siparişe göre pizza hazırlanan oyun açılır.
+- **Garson**: Misafirlerin istediklerini tepsiyle masalara yetiştirilen 60 saniyelik servis oyunu açılır.
+- **Üst kattaki misafirler**: Menüdeki gerçek yemek fotoğraflarıyla bir hafıza oyunu açılır. Fotoğraflar menü bölümünden otomatik alınır; menü güncellendiğinde oyun da güncellenir.
 
 ## Fotoğraf eklemek (satışı en çok artıracak adım)
 
@@ -63,39 +72,52 @@ Restoran sitelerinde gerçek fotoğraflar her şeyden çok satar. Önerilen adı
 
 Her fotoğrafa **açıklayıcı bir `alt` metni** yazın. Google Görseller'de çıkmanızı sağlar.
 
-## GitHub'a yüklemek
+## Yayınlamak: GitHub + Vercel
 
-Proje bir git deposu olarak hazır ve ilk commit atıldı. GitHub'a göndermek için:
+Kod GitHub'da (`gokalpyildiz/gulfem-hatun-konagi`). Site Vercel'de yayınlanır: `main` dalına her push'ta Vercel siteyi birkaç saniyede yeniden yayınlar. Derleme adımı yoktur; dosyalar olduğu gibi sunulur.
+
+### 1. Vercel projesini kurmak (bir kez)
+
+1. [vercel.com](https://vercel.com) → **Sign up / Log in → Continue with GitHub**. Ücretsiz *Hobby* planı yeterli. (İşletme sitesi olduğu için Vercel'in kurallarına göre *Pro* plan önerilir; trafik küçükken Hobby ile başlanabilir.)
+2. **Add New… → Project** → `gulfem-hatun-konagi` deposunu **Import** edin.
+3. Ayarlar:
+   - *Framework Preset*: **Other**
+   - *Build Command*: boş bırakın
+   - *Output Directory*: boş bırakın (kök dizin)
+4. **Deploy**. Site birkaç saniyede `https://gulfem-hatun-konagi.vercel.app` gibi bir önizleme adresinde açılır.
+
+### 2. Alan adını bağlamak
+
+`gulfemhatunkonagi.com` Natro üzerinden alındı (29.10.2027'ye kadar geçerli). Natro'da **otomatik yenilemeyi açın**.
+
+1. Vercel → proje → **Settings → Domains** → `gulfemhatunkonagi.com` ekleyin. Vercel `www.gulfemhatunkonagi.com` adresini de eklemeyi ve ana adrese yönlendirmeyi önerir; kabul edin.
+2. Vercel ekranda hangi DNS kayıtlarını istediğini gösterir. Genellikle şunlardır, ama **ekranda yazanı kullanın**:
+   - `@` için **A** kaydı: `76.76.21.21`
+   - `www` için **CNAME** kaydı: `cname.vercel-dns.com`
+3. Natro paneli → Alan Adlarım → gulfemhatunkonagi.com:
+   - **Park sayfası / web yönlendirme** özelliğini kapatın.
+   - **DNS Yönetimi**'nde `@` için var olan A kaydını (`85.159.66.93`) silin, Vercel'in A kaydını ekleyin.
+   - `www` için var olan yönlendirmeyi (`redirect.natrocdn.com`) silin, Vercel'in CNAME kaydını ekleyin.
+   - **MX kayıtlarına (mx-01 / mx-02.kurumsaleposta.com) dokunmayın.** Bunlar kurumsal e-postanız içindir.
+4. DNS birkaç dakika ile 24 saat arasında yayılır. Vercel'deki alan adı satırı **Valid Configuration** olunca site yayında demektir. SSL (https) sertifikası otomatik ve ücretsizdir.
+
+Natro'dan hosting paketi almanıza gerek yok; hosting Vercel'de.
+
+### 3. Eski GitHub Pages yayınını kapatmak
+
+Site daha önce GitHub Pages'te de yayındaydı. Aynı sitenin iki adreste durmaması için: GitHub → depo → **Settings → Pages → Unpublish site** (ya da *Source: None*).
+
+### Güncelleme yapmak
+
+Dosyayı düzenleyin, sonra:
 
 ```bash
-cd ~/development/gulfem-hatun-konagi
-gh repo create gulfem-hatun-konagi --public --source=. --remote=origin --push
+git add -A && git commit -m "Menü fiyatları güncellendi" && git push
 ```
 
-Ücretsiz GitHub hesabında Pages için deponun **public** olması gerekir. Sitede gizli bilgi yok.
+Vercel birkaç saniye içinde yeni hâli yayınlar. *Deployments* sekmesinden eski bir sürüme tek tıkla geri dönülebilir.
 
-GitHub Pages'i açmak için: GitHub'da depo → **Settings → Pages** → *Source: Deploy from a branch* → `main` / `(root)` → **Save**.
-Birkaç dakika içinde site `https://<kullanıcı-adınız>.github.io/gulfem-hatun-konagi/` adresinde yayında olur (alan adı bağlanana kadar önizleme adresi olarak kullanabilirsiniz).
-
-## En son: alan adını bağlamak
-
-`gulfemhatunkonagi.com` alan adı **zaten kayıtlı**: Natro (Nics Telekomünikasyon) üzerinden 29.10.2024'te alınmış, **29.10.2027'ye kadar geçerli**. Şu an Natro'nun park sayfasını gösteriyor. Yeni bir .com almanıza gerek yok; hesabın sizde (ya da işletmenizin adına) olduğundan emin olun ve **otomatik yenilemeyi açın**.
-
-Hazır olduğunuzda:
-
-1. Proje köküne içinde yalnızca `gulfemhatunkonagi.com` yazan `CNAME` adlı bir dosya ekleyip commit/push edin. (Ya da GitHub → Settings → Pages → *Custom domain* alanına yazın.)
-2. Natro paneli → Alan Adlarım → gulfemhatunkonagi.com → **DNS Yönetimi**:
-   - Varsa **park sayfası / web yönlendirme** özelliğini kapatın.
-   - `@` için var olan A kaydını (`85.159.66.93`) silin, yerine şu 4 A kaydını ekleyin:
-     `185.199.108.153` · `185.199.109.153` · `185.199.110.153` · `185.199.111.153`
-   - `www` için CNAME: `<kullanıcı-adınız>.github.io` (mevcut natrocdn yönlendirmesini silin)
-   - **MX kayıtlarına (mx-01 / mx-02.kurumsaleposta.com) dokunmayın.** Bunlar kurumsal e-postanız içindir.
-3. DNS 1–24 saat içinde yayılır. Sonra GitHub → Settings → Pages → **Enforce HTTPS** kutusunu işaretleyin (SSL ücretsizdir).
-4. Güvenlik için GitHub → Settings (hesap) → Pages → **Verified domains** bölümünden alan adını doğrulayın.
-
-Ek ücretli bir şey gerekmez: hosting ve SSL GitHub Pages'te ücretsizdir. Natro'dan hosting paketi almanıza gerek yok.
-
-İsteğe bağlı: `gulfemhatunkonagi.com.tr` şu an boşta. Markanızı korumak isterseniz alıp `.com`'a yönlendirebilirsiniz. Zorunlu değil.
+İsteğe bağlı: `gulfemhatunkonagi.com.tr` şu an boşta. Markanızı korumak isterseniz alıp Vercel'de `.com`'a yönlendirebilirsiniz. Zorunlu değil.
 
 ## Arama motorlarında öne çıkmak: yapılacaklar listesi
 
