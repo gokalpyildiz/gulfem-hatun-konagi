@@ -62,13 +62,13 @@
         winter: ['Kış', 'Soğuk günlerde konak sıcacık: salep ve sıcak çikolata sizi bekliyor.', 'Sıcak içeceklere göz atın', 'tab-sicak', 'WlZP031PK2zOGakCcyVL-1670775017403.jpg'],
         spring: ['İlkbahar', 'Bahar geldi: ferah salatalar ve bitki çaylarıyla hafif bir öğle molası.', 'Salatalara göz atın', 'tab-salata', 'RtGTGBr66cwg0U8MNQYR-d2d.jpg'],
         summer: ['Yaz', 'Yaz akşamları açık alanda: limonatalar, soğuk kahveler ve alkolsüz kokteyller.', 'Soğuk içeceklere göz atın', 'tab-soguk', 'RtGTGBr66cwg0U8MNQYR-c83.jpg'],
-        autumn: ['Sonbahar', 'Serinleyen akşamlara el açması siron, momo ve bir fincan Türk kahvesi.', 'Siron ve momoya göz atın', 'tab-siron', 'af-ac0.jpg'],
+        autumn: ['Sonbahar', 'Serinleyen akşamlara sıcacık, kremalı el yapımı makarnalar.', 'Makarnalara göz atın', 'tab-makarna', '9c6TQzYcGod1HSJgYIYx-1673092811436.jpg'],
       },
       en: {
         winter: ['Winter', 'The konak is warm and cosy on cold days: salep and hot chocolate are waiting for you.', 'See the hot drinks', 'tab-sicak', 'WlZP031PK2zOGakCcyVL-1670775017403.jpg'],
         spring: ['Spring', 'Spring is here: fresh salads and herbal teas for a light lunch break.', 'See the salads', 'tab-salata', 'RtGTGBr66cwg0U8MNQYR-d2d.jpg'],
         summer: ['Summer', 'Summer evenings outdoors: lemonades, iced coffees and alcohol-free cocktails.', 'See the cold drinks', 'tab-soguk', 'RtGTGBr66cwg0U8MNQYR-c83.jpg'],
-        autumn: ['Autumn', 'Hand-rolled siron, momo and a cup of Turkish coffee for cooler evenings.', 'See siron and momo', 'tab-siron', 'af-ac0.jpg'],
+        autumn: ['Autumn', 'Warm, creamy handmade pasta for cooler evenings.', 'See the pasta', 'tab-makarna', '9c6TQzYcGod1HSJgYIYx-1673092811436.jpg'],
       },
     }[lang];
     const m = now.getMonth(); // 0 = Ocak
