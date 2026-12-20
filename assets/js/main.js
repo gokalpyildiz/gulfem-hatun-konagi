@@ -1,8 +1,8 @@
 {
   const lang = document.documentElement.lang === 'en' ? 'en' : 'tr';
   const T = {
-    tr: { open: "Şu an açık · 24:00'e kadar", closed: "Şu an kapalı · 10:00'da açılıyor", today: 'Bugün', map: 'Gülfem Hatun Konağı haritası' },
-    en: { open: 'Open now · until midnight', closed: 'Closed now · opens at 10:00', today: 'Today', map: 'Map of Gülfem Hatun Konağı' }
+    tr: { open: "Şu an açık · 24:00'e kadar", closed: "Şu an kapalı · 12:00'de açılıyor", today: 'Bugün', map: 'Gülfem Hatun Konağı haritası' },
+    en: { open: 'Open now · until midnight', closed: 'Closed now · opens at 12:00', today: 'Today', map: 'Map of Gülfem Hatun Konağı' }
   }[lang];
 
   // İstanbul saatine göre açık / kapalı durumu
@@ -15,7 +15,7 @@
     day = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(parts.find(p => p.type === 'weekday').value);
   } catch (e) { /* eski tarayıcı: cihaz saati kullanılır */ }
 
-  const OPEN_HOUR = 10;   // açılış
+  const OPEN_HOUR = 12;   // açılış
   const CLOSE_HOUR = 24;  // kapanış (gece yarısı)
   const isOpen = hour >= OPEN_HOUR && hour < CLOSE_HOUR;
 
@@ -50,6 +50,36 @@
       box.append(frame);
       mapBtn.disabled = true;
     });
+  }
+
+  // Mevsim şeridi: aya göre öneri değişir. Sayfadaki HTML kış içeriğini taşır (JavaScript yoksa o görünür).
+  // Metni ya da önerilen menü sekmesini değiştirmek için aşağıdaki listeyi düzenleyin.
+  const seasonBox = document.querySelector('[data-season]');
+  if (seasonBox) {
+    const base = lang === 'en' ? '../images/menu/' : 'images/menu/';
+    const SEASONS = {
+      tr: {
+        winter: ['Kış', 'Soğuk günlerde konak sıcacık: salep ve sıcak çikolata sizi bekliyor.', 'Sıcak içeceklere göz atın', 'tab-sicak', 'WlZP031PK2zOGakCcyVL-1670775017403.jpg'],
+        spring: ['İlkbahar', 'Bahar geldi: ferah salatalar ve bitki çaylarıyla hafif bir öğle molası.', 'Salatalara göz atın', 'tab-salata', 'RtGTGBr66cwg0U8MNQYR-d2d.jpg'],
+        summer: ['Yaz', 'Yaz akşamları açık alanda: limonatalar, soğuk kahveler ve alkolsüz kokteyller.', 'Soğuk içeceklere göz atın', 'tab-soguk', 'RtGTGBr66cwg0U8MNQYR-c83.jpg'],
+        autumn: ['Sonbahar', 'Serinleyen akşamlara el açması siron, momo ve bir fincan Türk kahvesi.', 'Siron ve momoya göz atın', 'tab-siron', 'af-ac0.jpg'],
+      },
+      en: {
+        winter: ['Winter', 'The konak is warm and cosy on cold days: salep and hot chocolate are waiting for you.', 'See the hot drinks', 'tab-sicak', 'WlZP031PK2zOGakCcyVL-1670775017403.jpg'],
+        spring: ['Spring', 'Spring is here: fresh salads and herbal teas for a light lunch break.', 'See the salads', 'tab-salata', 'RtGTGBr66cwg0U8MNQYR-d2d.jpg'],
+        summer: ['Summer', 'Summer evenings outdoors: lemonades, iced coffees and alcohol-free cocktails.', 'See the cold drinks', 'tab-soguk', 'RtGTGBr66cwg0U8MNQYR-c83.jpg'],
+        autumn: ['Autumn', 'Hand-rolled siron, momo and a cup of Turkish coffee for cooler evenings.', 'See siron and momo', 'tab-siron', 'af-ac0.jpg'],
+      },
+    }[lang];
+    const m = now.getMonth(); // 0 = Ocak
+    const key = m === 11 || m < 2 ? 'winter' : m < 5 ? 'spring' : m < 8 ? 'summer' : 'autumn';
+    const [k, t, a, tab, img] = SEASONS[key];
+    seasonBox.querySelector('.season-k').textContent = k;
+    seasonBox.querySelector('.season-t').textContent = t;
+    const link = seasonBox.querySelector('.season-a');
+    link.dataset.tab = tab;
+    link.firstElementChild.textContent = a;
+    seasonBox.querySelector('.season-img').src = base + img;
   }
 
   // Menü sekmeleri (JavaScript yoksa tüm kategoriler alt alta görünür)

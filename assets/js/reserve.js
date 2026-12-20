@@ -10,6 +10,7 @@
     date: 'Date', time: 'Time',
     note: 'Your message opens ready in WhatsApp; just press send. Your booking is confirmed when we reply.',
     go: 'Continue on WhatsApp',
+    busy: 'Friday and Saturday evenings fill up early, so we recommend booking ahead.',
     msg: (n, a, d, t) => `Hello, I'd like to book a table.\n• People: ${n}\n• Seating: ${a}\n• Date: ${d}\n• Time: ${t}`,
     locale: 'en-GB',
   } : {
@@ -20,6 +21,7 @@
     date: 'Tarih', time: 'Saat',
     note: 'Mesajınız WhatsApp\'ta hazır açılır, göndermeniz yeterli. Rezervasyonunuz biz yanıtladığımızda kesinleşir.',
     go: 'WhatsApp\'ta devam et',
+    busy: 'Cuma ve cumartesi akşamları erken doluyoruz; yerinizi şimdiden ayırtmanızı öneririz.',
     msg: (n, a, d, t) => `Merhaba, rezervasyon yapmak istiyorum.\n• Kişi sayısı: ${n}\n• Alan: ${a}\n• Tarih: ${d}\n• Saat: ${t}`,
     locale: 'tr-TR',
   };
@@ -28,7 +30,7 @@
     out: '<path d="M3 10.5a9 6 0 0 1 18 0Z"/><path d="M12 10.5V21M8 21h8M12 4.5V3"/><path d="M6 15h12M7.5 15l-1 6M16.5 15l1 6"/>',
     any: '<path d="M4 7h12l-3-3M20 17H8l3 3"/>',
   };
-  const OPEN = 10, LAST = 23; // her gün 10:00 – 24:00; son masa 23:00
+  const OPEN = 12, LAST = 23; // her gün 12:00 – 24:00; son masa 23:00
 
   if (document.querySelector('[data-rez]') && typeof HTMLDialogElement === 'function') {
     let dlg, phone = '';
@@ -74,6 +76,7 @@
             <div><label class="rez-l" for="rez-date">${T.date}</label><input id="rez-date" type="date" min="${today}" max="${iso(max)}" required></div>
             <div><label class="rez-l" for="rez-time">${T.time}</label><select id="rez-time">${slots().map(s => `<option>${s}</option>`).join('')}</select></div>
           </div>
+          <p class="rez-busy" role="status" hidden>${T.busy}</p>
           <p class="rez-note">${T.note}</p>
           <button type="submit" class="btn btn-red"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>${T.go}</button>
         </form>`;
@@ -85,10 +88,20 @@
       setN(2);
       less.addEventListener('click', () => setN(n - 1));
       more.addEventListener('click', () => setN(n + 1));
+      // Cuma ya da cumartesi seçilince "erken doluyoruz" notu görünür
+      const dateIn = dlg.querySelector('#rez-date'), busy = dlg.querySelector('.rez-busy');
+      const syncBusy = () => {
+        const [y, m, d] = (dateIn.value || '').split('-').map(Number);
+        const wd = y ? new Date(y, m - 1, d).getDay() : -1;
+        busy.hidden = wd !== 5 && wd !== 6;
+      };
+      dateIn.addEventListener('input', syncBusy);
+      dateIn.addEventListener('change', syncBusy);
       dlg.fill = () => {
         const d = defaults();
-        dlg.querySelector('#rez-date').value = iso(d.day);
+        dateIn.value = iso(d.day);
         dlg.querySelector('#rez-time').value = d.time;
+        syncBusy();
       };
 
       dlg.querySelector('.play-x').addEventListener('click', () => dlg.close());
